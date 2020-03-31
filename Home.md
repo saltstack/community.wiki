@@ -8,3 +8,7 @@ We are open to feedback, let us know if something isn't working or if something 
 
 - [2020-02-20](https://github.com/saltstack/community/wiki/2020-02#2020-02-20)
 - [2020-02-27](https://github.com/saltstack/community/wiki/2020-02#2020-02-27)
+- [2020-03-13](https://github.com/saltstack/community/wiki/2020-03#2020-03-13)
+- [2020-03-19](https://github.com/saltstack/community/wiki/2020-03#2020-03-19)
+- [2020-03-26](https://github.com/saltstack/community/wiki/2020-03#2020-03-26) 
+
