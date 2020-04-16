@@ -4,6 +4,8 @@ We are giving this a try as we move towards a landing page. Until then, this is 
 
 We are open to feedback, let us know if something isn't working or if something is working well. We want to hear from you. Please email us core@salstack.com
 
+
+
 ## Weekly Meeting Minutes
 
 - [2020-02-20](https://github.com/saltstack/community/wiki/2020-02#2020-02-20)
@@ -11,4 +13,6 @@ We are open to feedback, let us know if something isn't working or if something 
 - [2020-03-13](https://github.com/saltstack/community/wiki/2020-03#2020-03-13)
 - [2020-03-19](https://github.com/saltstack/community/wiki/2020-03#2020-03-19)
 - [2020-03-26](https://github.com/saltstack/community/wiki/2020-03#2020-03-26) 
+- [2020-04-03](https://github.com/saltstack/community/wiki/2020-04#2020-04-02)
+- [2020-04-10](https://github.com/saltstack/community/wiki/2020-04#2020-04-10)
 
