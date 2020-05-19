@@ -2,7 +2,7 @@ The Community Open Hour is a weekly meeting between the Salt Core Team and Salt 
 
 These meetings are meant to share information, facilitate conversations, and collaborate to find solutions. Community members are encouraged to submit topics that they’d like to discuss and participate in the conversation during meetings.
 
-Logistics and Additional Information
+**Logistics and Additional Information**
 
 - We meet on Thursdays at 11:00am MT/5:00pm UTC via Zoom and livestream to https://www.twitch.tv/saltstackinc. For those who can't attend, we publish the Open Hour notes on this wiki and videos to the [SaltStack YouTube page](https://www.youtube.com/watch?v=P1RId97Gfm8&list=PL9svBjLDUl_-XfmQSCgE_uislHD_rRKfu). 
 
