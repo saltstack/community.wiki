@@ -5,8 +5,8 @@ One of the goals for this release was burning down the PR backlog. We started wi
 We are extending the feature/code freeze to May 22 at 10:00am MT/4:00pm UTC.
 
 How can you help?
-## If you have a PR you need included in Sodium, please get it in by Friday. These PRs must have passing tests. 
-## If you’d like help with your PRs, please reach out to Cassandra who will pair you with a Salt Core Team member.
+- If you have a PR you need included in Sodium, please get it in by Friday. These PRs must have passing tests. 
+- If you’d like help with your PRs, please reach out to Cassandra who will pair you with a Salt Core Team member.
 
 The Sodium Release Candidate date is set for Tuesday, June 2. Once the RC is available, please review and test it. The more issues we find and address, the more we ensure that the Sodium release is robust and meets our collective expectations. 
 
