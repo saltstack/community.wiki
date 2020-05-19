@@ -13,3 +13,5 @@ The Sodium Release Candidate date is set for Tuesday, June 2. Once the RC is ava
 Once the RC process begins, we will only review and merge critical fixes for the Sodium Release in the lead up to the June 17 General Availability (GA) date. To review the work for the Sodium Release please see the project board at https://github.com/saltstack/salt/projects/7. To view the updated release milestones, please visit: https://github.com/saltstack/community/wiki.
 
 On behalf of the entire Core Open Team, we appreciate your flexibility and collaboration throughout this release.
+
+![Release timeline Sodium 2020-05-19](https://github.com/saltstack/community/blob/master/doc/Release%20timeline%20Sodium%202020-05-19.png)
