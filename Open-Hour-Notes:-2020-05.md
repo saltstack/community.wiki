@@ -1,3 +1,13 @@
+# 2020-05-21
+
+## Agenda
+- Salt news and updates
+- Feedback Item of the Week: CVE in salt_rc packages
+- New SEP: Move unsupported releases to a separate URL
+- Closing SEP: Python version support
+- Community-Requested Topic: New distribution support policy
+- Open discussion and questions
+
 # 2020-05-14
 
 ## Agenda
