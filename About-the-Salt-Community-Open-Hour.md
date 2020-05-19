@@ -6,6 +6,6 @@ These meetings are meant to share information, facilitate conversations, and col
 
 - We meet on Thursdays at 11:00am MT/5:00pm UTC via Zoom and livestream to https://www.twitch.tv/saltstackinc. For those who can't attend, we publish the Open Hour notes on this wiki and videos to the [SaltStack YouTube page](https://www.youtube.com/watch?v=P1RId97Gfm8&list=PL9svBjLDUl_-XfmQSCgE_uislHD_rRKfu). 
 
-- To submit topic requests, visit our [Open Hour Topic Suggestion Form](https://docs.google.com/forms/d/1rA5C3fRmOAelNng0jcsPcs6TUeoCJRh-rng-NtDY_eM/edit) or reach out to Community Manager, Cassandra Faris. 
+- To submit topic requests, visit our [Open Hour Topic Suggestion Form](https://docs.google.com/forms/d/1rA5C3fRmOAelNng0jcsPcs6TUeoCJRh-rng-NtDY_eM/edit) or contact Community Manager, Cassandra Faris. 
 
 - To find the schedule for Open Hours and other community events, subscribe to the Salt Community Events [calendar](https://calendar.google.com/calendar/embed?src=saltstack.com_md73c3ufcs2eqbsmmnike4em80%40group.calendar.google.com&ctz=America%2FNew_York). 
