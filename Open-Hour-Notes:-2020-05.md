@@ -1,4 +1,13 @@
-# 2020-05-21
+# 2020-05-28
+
+## Agenda
+- Salt news and updates
+- Update on SEP #28: Move unsupported releases to a separate URL
+- Feedback Item of the Week: pop build and salt bin discussion
+- Discussion on SEP #18: Release Label Improvements
+- Open discussion and questions
+
+# 2020-05-21 _(notes to be updated later this week)_
 
 ## Agenda
 - Salt news and updates
