@@ -28,13 +28,15 @@ Sodium Release timeline: May 22 is the PR deadline. All PRs need passing tests-
      - Agendas published on Tuesdays
      - If a contributor requests a topic, they'll be notified when the topic is going to be covered in an Open Hour so they don't miss their request
 	
-## Closing SEP: Python Version Support: https://github.com/saltstack/salt-enhancement-proposals/pull/26 
+## Closing SEP: Python Version Support 
 Cassandra Faris and Wayne Werner
+- SEP: https://github.com/saltstack/salt-enhancement-proposals/pull/26
 - When Python brings something to end of life, we'll stop supporting it. This SEP makes that policy official.
 - The only impact on Sodium will be on Python 3.4 which we're not supporting
 
-## New SEP: Unsupported Releases: https://github.com/saltstack/salt-enhancement-proposals/pull/28
+## New SEP: Unsupported Releases
 Bryce Larson
+- SEP: ttps://github.com/saltstack/salt-enhancement-proposals/pull/28
 - The goal is to make it explicit that someone is at risk of installing an unsupported version
 - Much like Ubuntu and Debian move unsupported releases to another site, we are going to do the same thing
 - Any time a major release goes out of support, we'll move anything from that release to the archive website
