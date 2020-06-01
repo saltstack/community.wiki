@@ -36,7 +36,7 @@ Cassandra Faris
 Moe Anderson
 - Issues addressed in the releases this week: https://github.com/saltstack/salt/issues/57027  and https://github.com/saltstack/salt/issues/57016.
 - Several people are already on those packages downloading and updating them
-- This doesn't resolve issues related to CVEs. It fixes functional regressionsWe aren't anticipating any additional CVE-related patches. 
+- This doesn't resolve issues related to CVEs. It fixes functional regressions. We aren't anticipating any additional CVE-related patches. 
 - Bootstrap and Docker patches were updated as well
 
 ## Recalling Vulnerable Releases
