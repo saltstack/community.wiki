@@ -4,7 +4,7 @@
 - Twitch R&D Stream (https://www.twitch.tv/saltstackinc): Monday, Wednesday, and Friday at 1:00pm MT/7:00pm UTC with @Akm0d.
 - Twitch Testing Stream: Tuesday at 3:00pm MT/9:00pm UTC and Thursday at 11:00am MT/5:00pm UTC with @Wayne.
 - Twitch Open Hour Stream: Thursday at 11:00am MT/5:00pm UTC with Cassandra
-- Salt Community Open Hour: June 4 at 11:00am MT/5:00pm UTC - full agenda TBD. Please feel free to submit topic suggestions before Tuesday afternoon.
+- [Salt Community Open Hour](https://github.com/saltstack/community/wiki/About-the-Salt-Community-Open-Hour): June 4 at 11:00am MT/5:00pm UTC - full agenda TBD. Please feel free to submit topic suggestions before Tuesday afternoon.
 
 ## SEPs, Releases, and Updates
 - Release Label SEP 18 closing today: https://github.com/saltstack/salt-enhancement-proposals/pull/24
