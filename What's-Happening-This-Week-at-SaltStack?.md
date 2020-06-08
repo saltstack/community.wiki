@@ -1,3 +1,24 @@
+# Week of 2020-06-08
+
+## Events
+- Twitch R&D Stream (https://www.twitch.tv/saltstackinc): Monday, Wednesday, and Friday at 1:00pm MT/7:00pm UTC with @Akmod.
+- Twitch Testing Stream: Tuesday at 1:00pm MT/7:00pm UTC and Thursday at 11:00am MT/5:00pm UTC with @Wayne.
+- Community Open Hour: Thursday at 11:00am MT/5:00pm UTC on Zoom and Twitch. Please submit topic suggestions to me before Tuesday afternoon.
+
+## Working Groups (More info is available at https://github.com/saltstack/community)
+- Formulas: Tuesday at 9:00am MT/3:00pm UTC
+- Testing: Wednesday at 9:00am MT/3:00pm UTC
+- SSH: Thursday at 9:00am MT/3:00pm UTC
+- Documentation: Thursday at 12:00pm MT/6:00pm UTC
+- Cloud: Friday at 8:30am MT/2:30pm UTC
+
+## SEPs, Releases, and Updates
+- SEP #22: Moving old releases to archive.repo.saltstack.com is complete. We have not yet pulled the packages from repo.saltstack.com. Before that happens, there will be advance notice. In the mean time, we suggest that you migrate to a newer version sooner rather than later.
+- Release Status: We’ve taken in 11 number of issues against the RC and closed 8, while others will roll into the .1 release. We're ready to begin packaging.
+
+## Core Team Focus
+- Entering packaging and getting ready for the Sodium release.
+
 # Week of 2020-06-01
 
 ## Events
