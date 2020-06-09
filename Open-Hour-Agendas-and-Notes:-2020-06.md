@@ -18,14 +18,22 @@
 - Python 3 test coverage
 - Open discussion and questions
 
-## Salt news and updates
+## Salt News and Updates
 Cassandra Faris
+- Salt Virtual User Groups resume June 24 and will happen 3-4 times per month. We're aiming for a variety of topics and speakers from both the Core Team and our contributors. If anyone has questions about speaking or is interested in giving a talk, Cassandra can help schedule that. 
+- Communication channels: Slack, IRC, and the Google Group/Mailing List are the main communication It channels our community members use. We'll share release news, SEP updates, "What's Happening This Week?" posts, and Open Hour agendas on all of those channels, and post them on the Community Wiki.
+- The Community is becoming a hub for community information. It'll grow and evolve as we add more items to it.  
 
 ## SEP Statuses
-Cassandra Faris
+Cassandra Faris and Sage Robins
+- SEP #22 (unsupported releases url) is merged.
+- SEP #18 - release label improvements
+     - We'd planned to close it, but are reconfiguring and reworking it based on community feedback. 
+     - There will be a new SEP that dives into deeper questions that the original labels SEP wasn't meant to address. It will have a broader scope and will hopefully address community questions about the release cycle and the timing of PR and issue resolutions and merges. It will also include discussion on severity and other labels plus the use of release milestones. 
 
 ## Working Group Highlight: Cloud 
 Nick Hughes
+- 
 
 ## RC Status and Updates
 Sage Robins
