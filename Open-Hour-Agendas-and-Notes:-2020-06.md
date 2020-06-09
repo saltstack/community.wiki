@@ -1,3 +1,13 @@
+# 2020-06-11
+
+## Agenda
+- Salt news and updates
+- Open SEPs
+- Sodium release status
+- Modernizing network support post-deprecation
+- Bootstrap updates and POC
+- Open discussion and questions
+
 # 2020-06-04
 
 ## Agenda
