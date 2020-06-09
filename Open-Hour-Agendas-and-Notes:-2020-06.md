@@ -17,3 +17,21 @@
 - RC status and updates
 - Python 3 test coverage
 - Open discussion and questions
+
+## Salt news and updates
+Cassandra Faris
+
+## SEP Statuses
+Cassandra Faris
+
+## Working Group Highlight: Cloud 
+Nick Hughes
+
+## RC Status and Updates
+Sage Robins
+
+## Python 3 Test Coverage
+Wayne Werner
+
+## Open Discussion and Questions
+Community and Core Team
