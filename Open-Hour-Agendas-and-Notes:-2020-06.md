@@ -51,3 +51,20 @@ Wayne Werner
 
 ## Open Discussion and Questions
 Community and Core Team
+-  Closing PRs
+     - What's the approach to handling the PR backlog now that we're moving more quickly? The concern is PRs that have been waiting for a long time will be closed without being addressed.
+     - It's frustrating for contributors when PRs sit for months without acknowledgement, then get closed due to abandonment.
+     - Contributors get a week's notice asking them to rebase the PR against master and telling them the Core Team is available to help if needed. They get a week to respond before it's closed. The PR doesn't have to be resolved or rebased within a week. It just needs to be acknowledged by the contributor in order to stay open. 
+     - Currently, there's a lot of noise in the PR backlog making it hard to decide where to focus. We want to focus on the contributors who are active and prioritize their PRs. All PRs are valued, but resources to manage them are limited. PRs that have activity are prioritized over those that appear abandoned. 
+     - In some cases, the PRs sit because the contributor doesn't have capacity. 
+     - Takeaway: Core Team to change the messaging on closing and closed PRs. Clarify that if the contributor acknowledges the PR, it won't be closed. Also make sure contributors know we can reopen closed PRs at a more convenient time.
+- Community Feedback 
+     - Feedback is always welcome as we work to improve collaboration and the Salt project. We are a community working together and need feedback to help the project succeed. 
+     - One of the main Community Manager duties is gathering feedback, prioritizing it, and working to address it. If there's something you want to discuss, reach out to Cassandra. 
+- Contributors Abandoning PRs
+     - People sometimes abandon PRs because they don't get a response.
+     - Within a few days of a PR being submitted, a Core Team member should look at and acknowledge it. 
+     - The eventual goal is to acknowledge them within a business day and review them within a week. 
+- GitHub Notifications
+     - Default GitHub notifications are too noisy to effectively tell people which PRs to address in a day, which can cause PRs to go unacknowledged.
+     - GitHub notifications have new configuration and filtering options. Users can filter by repository and use "is lookups" and reasons to help manage PRs. Users can also share those notifications.
