@@ -9,9 +9,10 @@
 - Twitch R&D Stream (https://www.twitch.tv/saltstackinc): Monday, Wednesday, and Friday at 1:00pm MT/7:00pm UTC with SaltStack Engineer Tyler Johnson.
 - Twitch Testing Stream: Tuesday at 1:00pm MT/7:00pm UTC and Thursday at 11:00am MT/5:00pm UTC with SaltStack Engineer Wayne Werner.
 - Community Open Hour: Thursday at 11:00am MT/5:00pm UTC on Zoom and Twitch with Community Manager Cassandra Faris. Please submit topic suggestions to me before Tuesday afternoon.
-## Working Groups (More info is available at https://github.com/saltstack/community)
+## Working Groups
 - Windows: Tuesday at 9:30am MT/3:30pm UTC
 - MacOS: Tuesday at 11:00am MT/5:00pm UTC
+- More info is available at https://github.com/saltstack/community
 
 # Week of 2020-06-08
 
