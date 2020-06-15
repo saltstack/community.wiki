@@ -1,3 +1,18 @@
+# Week of 2020-06-15
+
+## SEPs, Releases, and Updates
+- Release Status: We are on schedule to release Sodium this Wednesday, June 17. More details will be posted throughout the week.
+## Core Team Focus
+- Finalizing and releasing Sodium!
+- Working on issues for the Sodium Point Release: https://github.com/saltstack/salt/projects/16.
+## Events
+- Twitch R&D Stream (https://www.twitch.tv/saltstackinc): Monday, Wednesday, and Friday at 1:00pm MT/7:00pm UTC with SaltStack Engineer Tyler Johnson.
+- Twitch Testing Stream: Tuesday at 1:00pm MT/7:00pm UTC and Thursday at 11:00am MT/5:00pm UTC with SaltStack Engineer Wayne Werner.
+- Community Open Hour: Thursday at 11:00am MT/5:00pm UTC on Zoom and Twitch with Community Manager Cassandra Faris. Please submit topic suggestions to me before Tuesday afternoon.
+## Working Groups (More info is available at https://github.com/saltstack/community)
+- Windows: Tuesday at 9:30am MT/3:30pm UTC
+- MacOS: Tuesday at 11:00am MT/5:00pm UTC
+
 # Week of 2020-06-08
 
 ## Events
