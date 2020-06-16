@@ -1,3 +1,9 @@
+# Salt CI Job Links
+
+We have lots of jobs, that have different triggers and locations that is not
+obvious to the public.  This is to publicly document in a centralized location
+where everything is.
+
 # Docs, Lint, Pre-commit
 Every Branch Push and every 6 hours, and PRs
 - https://jenkinsci.saltstack.com/job/pr-docs/job/master/
