@@ -171,4 +171,13 @@ Master branch dumps artifacts here:
 - https://artifactory.saltstack.net/ui/repos/tree/General/open-debian-staging
 - https://artifactory.saltstack.net/ui/repos/tree/General/open-rpm-staging
 
+# Docker build jobs
+Triggers:
+* Weekly and on push to saltdocker
+* All pushes to PRs on saltdocker
 
+Job URLs:
+- https://travis-ci.com/github/saltstack/saltdocker
+
+Master branch dumps artifacts here:
+- https://hub.docker.com/r/saltstack/salt
