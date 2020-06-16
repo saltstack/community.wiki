@@ -1,3 +1,13 @@
+# 2020-06-18
+
+## Agenda
+- Salt news and updates
+- Sodium release status and highlights
+- Working Group goals for Magnesium
+- SEP #22 - added pop, https://github.com/saltstack/salt-enhancement-proposals/pull/30
+- test-kitchen overview and project support with @Xorima, https://github.com/saltstack/salt/issues/57691
+- Open discussion and questions
+
 # 2020-06-11
 
 ## Agenda
