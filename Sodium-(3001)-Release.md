@@ -1,4 +1,6 @@
 ## Sodium (3001) Release
+Posted: June 17, 2020
+
 We are pleased to announce the 3001 release of Salt!
 
 - Release notes can be found here: https://docs.saltstack.com/en/latest/topics/releases/3001.html
@@ -11,6 +13,7 @@ updating to the latest version, please follow the instructions on repo.saltstack
 Thank you, as always, for your contributions!
 
 ## Sodium (3001) Release Candidate
+Posted: June 2, 2020
 
 As we near the release of 3001, a release candidate is available! We would love some help testing 3001rc1 before the GA release targeted for Wednesday. June 17th, 2020. Users can install via bootstrap, pypi, or distribution packages.
 - The tag: https://github.com/saltstack/salt/tree/v3001rc1
