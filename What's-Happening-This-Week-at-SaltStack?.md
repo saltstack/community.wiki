@@ -3,14 +3,17 @@
 ## SEPs, Releases, and Updates
 - Release Status: The Sodium release went live last week.
 - New SEP #22: Compartmentalize salt: Use pop-grains (grainsv2) for grain collection (https://github.com/saltstack/salt-enhancement-proposals/pull/30) is open for comments
+
 ## Core Team Focus
 - Planning for Magnesium
-- Working on 3001.1 fixes
+- Working on Sodium 3001.1 fixes
+
 ## Events
 - Twitch R&D Stream (https://www.twitch.tv/saltstackinc): Monday, Wednesday, and Friday at 1:00pm MT/7:00pm UTC with SaltStack Engineer Tyler Johnson
 - Twitch Testing Stream: Tuesday at 1:00pm MT/7:00pm UTC and Thursday at 11:00am MT/5:00pm UTC with SaltStack Engineer Wayne Werner
 - Salt Virtual Meetup: Wednesday at 3:00pm MT/9:00pm UTC featuring Salt Contributor Nicholas Hughes on Infra as Code with Idem. More information is available at: https://community.saltstack.com/events/details/saltstack-virtual-salt-contributors-presents-saltstack-virtual-user-group-infra-as-code-with-idem/#/
 - Community Open Hour: Thursday at 11:00am MT/5:00pm UTC on Zoom and Twitch with SaltStack Community Manager Cassandra Faris. Please submit topic suggestions to her before Tuesday afternoon
+
 ## Working Groups
 - Formulas: Tuesday at 11:00am MT/5:00pm UTC
 - Documentation: Thursday at 12:00pm MT/6:00pm UTC
