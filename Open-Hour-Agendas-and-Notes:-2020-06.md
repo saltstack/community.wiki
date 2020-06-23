@@ -1,3 +1,13 @@
+# 2020-06-25
+
+## Agenda
+- Salt news and updates
+- Tiamat naming and background with Tom Hatch
+- Community request: pushing fixes more quickly
+- PR discussion: git_pillar: Avoid checkout to improve performance and fix inconsistency: https://github.com/saltstack/salt/pull/57540
+- Magnesium MVP discussion: Communicating PR process and status
+- Open discussion and questions
+
 # 2020-06-18
 
 ## Agenda
