@@ -18,6 +18,41 @@
 - test-kitchen overview and project support with @Xorima, https://github.com/saltstack/salt/issues/57691
 - Open discussion and questions
 
+## Salt News and updates
+Cassandra Faris
+- Big news: Sodium is live
+     - Sodium blog posts
+          - Thanks to Community Member Max Arnold for another excellent "[What's New in Salt?](https://salt.tips/whats-new-in-salt-sodium/)?" blog post. 
+          - A [Sodium recap](https://community.saltstack.com/blog/salt-3001-sodium-release-highlights-1/) from a community management perspective is available on the SaltStack Community Site.
+- PR Merge Jam planning in progress. May include a Documentation Jam, opening keynote, and short talks throughout the event.
+- Meetup featuring Nick Hughes speaking on Infra as Code with Nick Hughes scheduled for June 24. More details are at community.saltstack.com
+
+## Sodium release status and highlights
+Core Team
+- Community
+     - This was the first release cycle that Cassandra Faris was fully involved from planning stages to release. 
+     - Community growth was exciting. Went from 141 contributors in Neon to 204 in Sodium, burned down items in PR Merge backlog, increased event attendance, added the Formulas Working Group, repaired the IRC-Slack bridge, worked on the CVE salt-miner-bridge, hosted several virtual meetups, and set a Twitch schedule that includes Test Clinics.
+     - Communication processes firmed up and streamlined. Timeline in place for recurring events. 
+     - Core Team is proud of the community's work and thankful for their flexibility as we faced the COVID-19 and CVE-related challenges.
+- This release cycle included 2 additional releases: a bug fix and the CVE, along with patches for previous versions of Salt. This was a major accomplishment for the team that it's never done before. The work couldn't have been done without the community. Thank you to all who contributed! 
+- Additional major Sodium contributions: MSI Installer for Windows, switch to PyCryptodome, documentation fixes, foundation work for future releases, initial implementation of towncrier, and increased contributions from the Working Group.
+- Move to purely Python 3 will be a big improvement from a support and development standpoint.
+
+## Working group goals for Magnesium
+Cassandra Faris and Working Group Captains
+- Cloud: More involvement
+- Recurring theme: Working Groups are looking for members. These are a great place to get involved in the aspects of Salt that matter most to individual contributors.
+
+## SEP #22 - added pop
+Tyler Johnson
+- SEP link: https://github.com/saltstack/salt-enhancement-proposals/pull/30.
+
+## test-kitchen overview and project support
+Community Member Jason Field 
+
+## Open discussion and questions
+Community and Core Team
+
 # 2020-06-11
 
 ## Agenda
@@ -37,7 +72,7 @@ Cassandra Faris
      - Cassandra to contact WG captains to find out Magnesium priorities
 
 ## IRC to Slack Bridge
-Wayne Werner and Imran Iqbal
+Wayne Werner and Community Member Imran Iqbal
 - Using the Matrix bridge in the Slack #formulas channel. There is an issue where new users who join in Slack don't always show up in IRC, waiting to hear feedback from Matrix.
 - Bridge setup completed during the Open Hour thanks to Gareth and Imran.
 
@@ -127,7 +162,7 @@ Cassandra Faris and Sage Robins
      - There will be a new SEP that dives into deeper questions that the original labels SEP wasn't meant to address. It will have a broader scope and will hopefully address community questions about the release cycle and the timing of PR and issue resolutions and merges. It will also include discussion on severity and other labels plus the use of release milestones. 
 
 ## Working Group Highlight: Cloud 
-Nick Hughes
+Community Member Nick Hughes
 - We hear a lot about Working Groups, but don't always know what they're doing. These highlights let them share their projects with the greater community and potentially find more members. Anyone is welcome to join a Working Group. The Working Group meeting schedule is on the Salt Community Events [Calendar](https://calendar.google.com/calendar/embed?src=saltstack.com_md73c3ufcs2eqbsmmnike4em80%40group.calendar.google.com&ctz=America%2FNew_York%27).  
 - The current Working Group focus is idem. Idem is one of the next generation open source platforms that was announced last fall. Cloud providers are the first foray into releasing idem plugins into the world. 
 - Idem Background information: Thomas Hatch came up with the Plugin-Oriented Programming (POP) paradigm. Idem was one of the applications released in POP. It's similar to the stateful enforcement and execution module functionality that is in Salt today. It allows us to write plugins that are in separate repositories. They can be iterated at their own speed and contain the cloud functionality that we'd like. 
