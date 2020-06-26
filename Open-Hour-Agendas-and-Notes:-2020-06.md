@@ -40,7 +40,15 @@ Core Team
 
 ## Working group goals for Magnesium
 Cassandra Faris and Working Group Captains
-- Cloud: More involvement
+- Cloud (Nick Hughes): “I think the only thing we're pushing is more involvement, so if someone just wants to mention that we'd love to have contributors come help us with developing the next generation of cloud modules, that'd be awesome!”.
+- Documentation (Alan Culver & Alyssa Rock): “Work on laying the groundwork to transition the Salt docs over to the new theme and separate the core docs out from the Salt project (not including module documentation and anything in docstrings).”.
+     - SaltStack is currently implementing a new theme across several areas. The theme will allow upgrades to Sphinx (the documentation compiler we use). 
+     - The new theme shows users how to do different commands in different operating systems with a simple click on a tab as well as other features. 
+- Formulas (Imran Iqbal): Nothing specific. Doing work and focusing on the tiger board and meeting every other week. 
+- Mac OS (Wesley Whetstone): WWDC is coming soon and will likely result in a new MacOS version. The group is trying to prepare for that. They're working on getting the Salt MacOS package fully signed and notarized by Apple which will open up new capabilities. The group is also xxcited to work with Idem Darwin project and with new modules. 
+- SSH: No response.
+- Testing: No response.
+- Windows (Shane Lee): The group will likely focus on Pop Grains and is working on planning. 
 - Recurring theme: Working Groups are looking for members. These are a great place to get involved in the aspects of Salt that matter most to individual contributors.
 
 ## SEP #22 - added pop
