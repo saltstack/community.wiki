@@ -1,3 +1,12 @@
+# Week of 2020-06-29
+
+## SEPs, Releases, and Updates
+- July 8: Deadline to submit bug fixes for the point release. The bugfix release board is available for review here: https://github.com/saltstack/salt/projects/16
+- July 15: Point release date
+
+## Core Team Focus
+- The team is taking a Summer break June 29-July 4. We'll be back refreshed and ready for the point release and Magnesium next week.
+
 # Week of 2020-06-22
 
 ## SEPs, Releases, and Updates
