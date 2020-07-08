@@ -45,7 +45,7 @@ Cassandra Faris and Working Group Captains
      - SaltStack is currently implementing a new theme across several areas. The theme will allow upgrades to Sphinx (the documentation compiler we use). 
      - The new theme shows users how to do different commands in different operating systems with a simple click on a tab as well as other features. 
 - Formulas (Imran Iqbal): Nothing specific. Doing work and focusing on the tiger board and meeting every other week. 
-- Mac OS (Wesley Whetstone): WWDC is coming soon and will likely result in a new MacOS version. The group is trying to prepare for that. They're working on getting the Salt MacOS package fully signed and notarized by Apple which will open up new capabilities. The group is also xxcited to work with Idem Darwin project and with new modules. 
+- Mac OS (Wesley Whetstone): WWDC is coming soon and will likely result in a new MacOS version. The group is trying to prepare for that. They're working on getting the Salt MacOS package fully signed and notarized by Apple which will open up new capabilities. The group is also excited to work with Idem Darwin project and with new modules. 
 - SSH: No response.
 - Testing: No response.
 - Windows (Shane Lee): The group will likely focus on Pop Grains and is working on planning. 
@@ -54,12 +54,32 @@ Cassandra Faris and Working Group Captains
 ## SEP #22 - added pop
 Tyler Johnson
 - SEP link: https://github.com/saltstack/salt-enhancement-proposals/pull/30.
+- SEP title: Compartmentalize salt: Use pop-grains (grainsv2) for grain collection
 
 ## test-kitchen overview and project support
 Community Member Jason Field 
+- Jason is a maintainer for test-kitchen and is looking for people to help maintain things. The maintainers want to help make sure that this project will remain compatible with Salt. This maintenance work would mostly focus on reviewing PRs and what people are proposing as features. 
+- He's opened an issue asking for help: https://github.com/saltstack/salt/issues/57691
+- It was great to see a contributor reach out and ask Salt to help with their project. Others are welcome to do this at any time. It helps community as a whole grow.
 
 ## Open discussion and questions
 Community and Core Team
+- Are we still following the dot releases on major releases and slating features for new major releases?
+     - Yes. The bugfix release focuses on smaller or minor fixes plus some Python 2/Python 3 updates.
+     - CVE releases are focused only on CVEs.
+     - We will continue this cycle. We will share dates and deadlines with the community as they're finalized. 
+- Community management, communication, and releases
+     - One of the Community Manager's areas of focus is to make sure these updates, SEPs, and other news are shared with the community. Cassandra is open to feedback and requests as we improve communication processes. 
+     - Internally, we use a community-requests Slack channel to share requests for help and areas of feedback.
+     - As several community members start suggesting or requesting things, the team takes a closer look at implementing them.
+- How long will 2019.2 be supported and will any further fixes be released for that version?
+     - Currently in CVE maintenance only. 
+     - CVE maintenance ends September 30, 2020.
+- Besides kitchen-salt, what other links are there between Salt and test-kitchen?
+     - Salt currently consumes the Docker platform and uses it in several other areas. 
+     - Dafydd has aleady managed to get Windows testing using Kitchen working via GitHub Actions. More details are available [here](https://github.com/saltstack-formulas/openvpn-formula/pull/129).
+- What releases are after Magnesium?
+     - Aluminium, then Silicone.    
 
 # 2020-06-11
 
