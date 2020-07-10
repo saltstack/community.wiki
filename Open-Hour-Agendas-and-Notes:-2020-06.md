@@ -8,6 +8,24 @@
 - Magnesium MVP discussion: Communicating PR process and status
 - Open discussion and questions
 
+## Salt news and updates
+Cassandra Faris
+
+## Tiamat naming and background 
+Tom Hatch
+
+## Community request: pushing fixes more quickly
+Core Team
+
+## PR discussion: git_pillar: Avoid checkout to improve performance and fix inconsistency: https://github.com/saltstack/salt/pull/57540
+Wayne Werner
+
+## Magnesium MVP discussion: Communicating PR process and status
+Cassandra Faris
+
+## Open discussion and questions
+Community and Core Team
+
 # 2020-06-18
 
 ## Agenda
