@@ -1,3 +1,24 @@
+# Week of 2020-07-13
+
+## SEPs, Releases, and Updates
+- July 20: Point Release Date
+
+## Core Team Focus
+- Continue working on issues for the Sodium Point Release
+- Finish planning for Magnesium and PR Merge Jam
+
+## Events
+- Virtual Salt Contributors Meetup: Wednesday at 10:00am MT/4:00pm UTC. SaltStack Software Engineer @garethgreenaway is presenting Salt Pillar for Secrets Management. Additional details are on the community website: https://community.saltstack.com/events/details/saltstack-virtual-salt-contributors-presents-saltstack-virtual-user-group-europe-salt-pillar-for-secrets-management/#/.
+- Twitch R&D Stream (https://www.twitch.tv/saltstackinc): Monday, Wednesday, and Friday at 1:00pm MT/7:00pm UTC with SaltStack Engineer @Akmod.
+- Twitch Testing Stream: Tuesday at 1:00pm MT/7:00pm UTC and Thursday at 11:00am MT/5:00pm UTC with SaltStack Engineer @Wayne.
+- Community Open Hour: Thursday at 11:00am MT/5:00pm UTC on Zoom and Twitch with SaltStack Community Manager Cassandra Faris. Please submit topic suggestions to me before Tuesday afternoon.
+- PR Merge Jam: July 28-30 via Zoom, Twitch, and Slack.
+- Anytime: Subscribe to the Salt monthly newsletter at www.saltstack.com/newsletter_Slack
+
+## Working Groups (More info is available at https://github.com/saltstack/community)
+- Cloud: Monday at 4:00pm MT/10:00pm UTC
+- SSH: Thursday at 9:00am MT/3:00pm UTC
+
 # Week of 2020-07-06
 
 ## SEPs, Releases, and Updates
