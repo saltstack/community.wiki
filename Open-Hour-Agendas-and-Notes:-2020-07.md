@@ -1,3 +1,11 @@
+# 2020-07-16
+
+- Salt news and updates
+- Triage process
+- Community request: Salt Virtual Terminal and TTY Streams
+- Building Tests
+- Open discussion and questions
+
 # 2020-07-09
 
 ## Agenda
