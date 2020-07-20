@@ -1,7 +1,7 @@
 # Week of 2020-07-20
 
 ## SEPs, Releases, and Updates
-- Updated point release date: July 27
+- Point release status: The point release is delayed due to a bug found late in testing the RC and a test failure we are fixing. The current anticipated release date is July 27.
 - Rsync deprecation date: July 27 (https://repo.saltstack.com/#mirror)
 
 ## Core Team Focus
