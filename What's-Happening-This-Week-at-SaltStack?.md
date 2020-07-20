@@ -1,3 +1,25 @@
+# Week of 2020-07-20
+
+## SEPs, Releases, and Updates
+- Updated point release date: July 27
+- Rsync deprecation date: July 27 (https://repo.saltstack.com/#mirror)
+
+## Core Team Focus
+- Triage: Wayne, Kirill, Derek, and Sage. Starting this week, we're streaming Triage on Zoom and Twitch at 12:00pm MT/6:00pm UTC. https://saltstack.zoom.us/j/97100490426
+- Finalizing the point release
+
+## Events
+- Virtual Salt Contributors Meetup: Wednesday at 3:00pm MT/9:00pm UTC. Salt Contributor Christan McHugh  is speaking on integrating Zabbix and Salt. Additional details are on the community website: https://community.saltstack.com/events/details/saltstack-virtual-salt-contributors-presents-saltstack-virtual-user-group-integrating-zabbix-and-salt/#/.
+- Twitch R&D Stream (https://www.twitch.tv/saltstackinc): Monday, Wednesday, and Friday at 1:00pm MT/7:00pm UTC with SaltStack Engineer Tyler Johnson.
+- Twitch Testing Stream: Tuesday at 1:00pm MT/7:00pm UTC and Thursday at 11:00am MT/5:00pm UTC with SaltStack Engineer Wayne Werner.
+- Community Open Hour: Thursday at 11:00am MT/5:00pm UTC on Zoom and Twitch with SaltStack Community Manager Cassandra Faris. Please submit topic suggestions to Cassandra before Tuesday afternoon.
+- Anytime: Subscribe to the Salt monthly newsletter at www.saltstack.com/newsletter_Slack
+
+## Working Groups (More info is available at https://github.com/saltstack/community)
+- Windows: Tuesday at 9:30am MT/3:30pm UTC
+- MacOS: Tuesday at 1:00pm MT/7:00pm UTC
+- Documentation: Thursday at 12:00pm MT/6:00pm UTC
+
 # Week of 2020-07-13
 
 ## SEPs, Releases, and Updates
