@@ -7,6 +7,7 @@
 ## Core Team Focus
 - Triage: Wayne, Kirill, Derek, and Sage. Starting this week, we're streaming Triage on Zoom and Twitch at 12:00pm MT/6:00pm UTC. https://saltstack.zoom.us/j/97100490426
 - Finalizing the point release
+- PR Merge Jam planning: https://community.saltstack.com/events/details/saltstack-virtual-salt-contributors-presents-community-pr-merge-jam/#/
 
 ## Events
 - Virtual Salt Contributors Meetup: Wednesday at 3:00pm MT/9:00pm UTC. Salt Contributor Christan McHugh  is speaking on integrating Zabbix and Salt. Additional details are on the community website: https://community.saltstack.com/events/details/saltstack-virtual-salt-contributors-presents-saltstack-virtual-user-group-integrating-zabbix-and-salt/#/.
