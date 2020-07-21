@@ -1,3 +1,10 @@
+# 2020-07-23
+
+- Salt news and updates
+- Release timeline updates
+- PR Merge Jam prep
+- Open discussions and questions
+
 # 2020-07-16
 
 - Salt news and updates
