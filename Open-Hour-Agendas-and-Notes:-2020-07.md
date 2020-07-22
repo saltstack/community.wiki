@@ -15,7 +15,7 @@
 
 ## Salt news and updates
 Community Manager Cassandra Faris
-- 
+- The meetup schedule is currently full through August 5. The team is looking for speakers for the other August meetups. 
 
 ## Triage process
 ## Community request: Salt Virtual Terminal and TTY Streams
