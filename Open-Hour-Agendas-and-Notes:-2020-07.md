@@ -59,4 +59,16 @@ Cassandra Faris and Sage Robins
 
 ## Open discussion and questions
 Community and Core Team
-- 
+-  We're trying to determine the best place for people to get Salt information. This is a recurring question/request from community members. What are some suggestions and ideas for communicating information?
+     - Possible options include a forum and an RSS feed. The team is researching options and tools.
+     - Community suggestions and comments
+          - "An RSS feed should include information for new releases, breaking changes and known errata". 
+          - "Definitely see the benefit of forums, as that's more permanent and less realtime than both slack and irc. it's also got a wider scope than issues can cover". 
+          - "I think a forum would be great. I was hoping the google groups would satisfy that, but it hasn’t. Slack is too quick imo for longer discussions such as a forum."
+          - "Need to be careful not to split focus too much tho. as a user i wouldn't want there to be lots of places i need to keep track of".
+          - "Zulip: It's like Slack but allows threads with topic names per channel. That brings it a step closer to being forum-like -- and keeps the entire history (searchable). We're using it for the CI for the Formulas Working Group and collecting everything into topics. https://saltstack-formulas.zulipchat.com/#narrow/stream/239693-CI -- you'd need to use a GitHub-based login to check this out". There are GitHub discussions, which we're also using -- but they're not searchable (at the moment)".
+          - "Developers will likely have a GitHub account, but salt users aren't all developers".
+          - "Of course you could always have a slack channel dedicated to automated notifications about issues/threads/posts/whatever in any other system being used"
+- IRC and forum tool suggestions
+     - IRC: Weechat, Glowing Bear, IRC Cloud, irssi
+     - Forum: Zulip, Discourse, GitHub (within PRs/issues)
