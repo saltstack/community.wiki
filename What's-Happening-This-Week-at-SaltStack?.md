@@ -12,7 +12,7 @@
 - [Community PR Jam](https://community.saltstack.com/events/details/saltstack-virtual-salt-contributors-presents-community-pr-merge-jam/#/) with Cassandra Faris, Sage Robins, Gareth Greenaway, Pedro Algarvio, Wayne Werner, Tyler Johnson, Kirill Ponomarev, and Chad McMarrow: Tuesday-Thursday, 8:00am-4:00pm MT/2:00pm-10:00pm UTC. 
 - Twitch R&D Stream (https://www.twitch.tv/saltstackinc): Monday and Friday at 1:00pm MT/7:00pm UTC with SaltStack Engineer Tyler Johnson.
 - Twitch Testing Stream: Tuesday at 1:00pm MT/7:00pm UTC and Thursday at 11:00am MT/5:00pm UTC with SaltStack Engineer Wayne Werner.
-- [New Blog Post]((https://www.saltstack.com/blog/death-star-cio/?utm_source=Github&utm_campaign=7010h000001UNgoAAG): Death Star CIO Breaks Silence - Is IT Security to Blame?
+- [New Blog Post](https://www.saltstack.com/blog/death-star-cio/?utm_source=Github&utm_campaign=7010h000001UNgoAAG): Death Star CIO Breaks Silence - Is IT Security to Blame?
 
 ## Working Groups (More info is available at https://github.com/saltstack/community)
 - Formulas: Tuesday at 11:00am MT/5:00pm UTC
