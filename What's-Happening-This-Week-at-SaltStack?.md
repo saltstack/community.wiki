@@ -1,3 +1,22 @@
+# Week of 2020-08-03
+
+## Releases, SEPs, and Updates
+- Point Release Date: August 6. This release was delayed to a bug found late in the RC process that caused Salt-api to fail to start. While fixing the bug, we found a problem with the manual process and made a mistake in not getting all PRs labeled for the Point Release, causing the additional delay.
+
+## Core Team Focus
+- Development: Finalizing testing and preparing for the Point Release, ongoing Tornado work
+- Community: Planning for Contributor Guide updates
+
+## Events
+- Virtual Salt Contributors Meetup: Wednesday at 3:00pm MT/9:00pm UTC. Salt Contributor Christian McHugh is speaking on integrating Zabbix and Salt. Additional details are on the community website.
+- Twitch R&D Stream (https://www.twitch.tv/saltstackinc): Monday and Friday at 1:00pm MT/7:00pm UTC with SaltStack Engineer Tyler Johnson.
+- Twitch Testing Stream: Tuesday at 1:00pm MT/7:00pm UTC and Thursday at 11:00am MT/5:00pm UTC with SaltStack Engineer Wayne Werner.
+- Twitch Triage Stream: Tuesday at 12:00pm MT/6:00pm UTC with Open Team members.
+- Community Open Hour: Thursday at 11:00am MT/5:00pm UTC on Zoom and Twitch with SaltStack Community Manager Cassandra Faris. Please submit topic suggestions to her before Tuesday afternoon.
+
+## Working Groups (More info is available at https://github.com/saltstack/community)
+- Documentation: Thursday at 12:00pm MT/6:00pmpm UTC.
+
 # Week of 2020-07-27
 
 ## SEPs, Releases, and Updates
