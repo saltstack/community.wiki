@@ -1,4 +1,4 @@
-# 2020-07-23
+# 2020-08-06
 
 - Salt news and updates
 - Sodium Point release: status update and what's included
