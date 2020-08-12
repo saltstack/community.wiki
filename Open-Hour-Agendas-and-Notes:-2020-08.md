@@ -54,16 +54,20 @@ SaltStack Project Manager Sage Robins and Technical Writers Alyssa Rock and Dere
 
 ## Open discussion and questions
 Community and Core Team
-- Q: When will the new Community Wiki come out?
+- Contributor Question: When will the new Community Wiki come out?
      - The wiki and community site are the 2 main sources of community information. The community site is more for blogs and events. 
      - The wiki is going to be the place to go for Open Hour notes and release information. A goal for Magnesium is to organize the wiki better before it grows. Research on how to organize GitHub wikis is needed.  
-     - Community comment: "Keeping the core documentation in the codebase makes a lot of sense.  A wiki would allow you to push the use case documentation out to end users more easily, more articles than manuals"
-- Q: The man pages are updated as part of the release process and shouldn't be updated on PRs. Why do we have store them in the SaltStack repo vs. building them when man (manual) pages are needed?
+     - Contributor Comment: "Keeping the core documentation in the codebase makes a lot of sense.  A wiki would allow you to push the use case documentation out to end users more easily, more articles than manuals"
+- Contributor Question: The man pages are updated as part of the release process and shouldn't be updated on PRs. Why do we have store them in the SaltStack repo vs. building them when man (manual) pages are needed?
      - History: Five years ago, when building docs, we had issues with Sphinx's different versions and decided to create one source of documentation. The docs repo was to be this source. This avoided the problems that came with building docs in all different versions of Sphinx. 
      - Man pages are built every release. There is always a PR for those updated pages. There may not be a good reason for storing them into the repo. Sage is going to look into whether we need to continue this. 
-- How can someone contribute use cases?
+- Contributor Question: How can someone contribute use cases?
      - We haven't decided anything yet, but will have a better idea after the August 13 Documentation Working Group meeting. 
      - We would like to include those use cases for the Docs Jam. 
-
-
-- Q: How do we do integration testing?
+- Contributor Question: How do we do integration testing?
+     - Overview: We currently have a limited subset of tests that run on PRs. These are the fastest and make up 80-90% of our test cases. We have periodic branch builds that run against the master branch. There are future plans to improve the test suite and end-to-end process. 
+     - We use three main test types. Here are some basic definitions that give us a shared frame of reference. 
+          - Unit: Testing one function in isolation (no network or disc calls) and tells what's going on internal to Salt. The goal is to get a reasonable level of confidence that we're not breaking code on PRs. These tests aren't going to check underlying systems. 
+          - Functional: Narrow, focused tests that make a networking or disc call. Still relatively fast because they're doing something simple and don't require a master or minion. 
+          - Integration: Test end-to-end, spinning up a master and minion to test in a full Salt environment. They are slower than the other two types of tests and don't run on every PR due to setup time. They provide a high-level perspective of real world scenarios. 
+     - Bring testing questions to the Testing Clinic [Twitch](https://www.twitch.tv/saltstackinc) streams on Tuesdays at 1:00pm MT/7:00pm UTC and Thursday at 11:00am MT/5:00pm UTC with SaltStack Engineer Wayne Werner. This provides a hands-on, supported opportunity to write tests. 
