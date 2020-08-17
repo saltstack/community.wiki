@@ -1,3 +1,24 @@
+#Week of 2020-08-17
+
+## Releases, SEPs, and Updates
+- In the coming weeks, Salt will switch to PyTest as the only test runner because runtests.py is reaching its end of life. A blog post with more detail will go live this week.
+
+## Core Team Focus
+- Development: Planned tech debt issues.
+- Community: Working on the new contributor greeting and orientation process.
+
+## Events
+- Twitch R&D Stream (https://www.twitch.tv/saltstackinc): Monday and Friday at 1:00pm MT/7:00pm UTC with SaltStack Engineer @Akmod.
+- Twitch Testing Stream: Tuesday at 1:00pm MT/7:00pm UTC and Thursday at 11:00am MT/5:00pm UTC with SaltStack Engineer @Wayne.
+- Twitch Triage Stream: Tuesday at 12:00pm MT/6:00pm UTC with Open Team members.
+- Community Open Hour: Thursday at 11:00am MT/5:00pm UTC on via Zoom and Twitch with SaltStack Community Manager Cassandra Faris. Please submit topic suggestions via Slack, IRC, or the Google Form before Tuesday afternoon.
+- Code PaLOUsa Conference: Friday at 6:30am MT/12:30pm UTC. I'll be speaking on "Business & Tech: A Communication Guide".
+
+## Working Groups (More info is available at https://github.com/saltstack/community)
+- Windows: Tuesday at 9:30am MT/3:30pm UTC. Join us at https://zoom.us/j/391793892.
+- MacOS: Tuesday at 11:00am MT/5:00pm UTC. Join us at https://zoom.us/j/608412316.
+- Documentation: Thursday at 12:00pm MT/6:00pm UTC. Join us https://zoom.us/j/255089953.
+
 # Week of 2020-08-03
 
 ## Releases, SEPs, and Updates
