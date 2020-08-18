@@ -15,22 +15,23 @@ SaltStack SVP of Engineering, Moe Anderson
 _Thank you to SaltStack UX Designer Serena Jolley for creating these notes in realtime_
 
 Salt Open vision, mission, goals, commitment
-Vision: To establish the community-built Salt Open software as the leading platform for Infrastructure Automation and Management
-Mission: The Salt Open core team unites a global open source community to collaborate, build, secure, deliver, maintain, and promote Salt. 
-Driver for this team is to and from the community
-Has been used on a global scale
-Values: 
-Communication - We seek community participation. We are open and transparent
-Action - We act decisively and proactively, embracing what we learn from both our successes and our mistakes. We understand our mistakes and work to avoid repeating them.
-Teamwork - We add value to the Salt community by helping each other solve problems to create quality human and digital experiences. We arbitrate for the benefit of the community
-Fun+Respect - We respect and value inclusivity in our global community and strive to recognize, understand, and respond to its needs. We have fun working on this exciting project.
-Salt Core team: Bryce, Cassandra (community manager), Chad, Daniel (leads the work on many of our more critical upgrades), Derek (Dedicated documentation writer), Dmitry, Frode, Gareth, Jarom (dedicated SRE), Joe (Windows expertise), Kirill (seasoned SRE and test engineer), Megan (senior developer), Pedro (senior member of the team, built much of our test infrastructure), Sage (release manager), Shane (Windows expertise), Tyler (works diligently on Salt Cloud), Wayne (keeps track of release quality), Tom (our founder), Moe (overall management)
-Goals:
-Merge fast and confidently
-Give community more of a say in work and direction
-Understand what is going on
-Improve quality and code base stability
-Ease and accelerate onboarding
+- Vision: To establish the community-built Salt Open software as the leading platform for Infrastructure Automation and Management
+- Mission: The Salt Open core team unites a global open source community to collaborate, build, secure, deliver, maintain, and promote Salt. 
+     - Driver for this team is to and from the community
+     - Has been used on a global scale
+- Values: 
+     - Communication - We seek community participation. We are open and transparent
+     - Action - We act decisively and proactively, embracing what we learn from both our successes and our mistakes. We understand our mistakes and work to avoid repeating them.
+     - Teamwork - We add value to the Salt community by helping each other solve problems to create quality human and digital experiences. We arbitrate for the benefit of the community
+     - Fun+Respect - We respect and value inclusivity in our global community and strive to recognize, understand, and respond to its needs. We have fun working on this exciting project.
+- Salt Core team: Bryce, Cassandra (community manager), Chad, Daniel (leads the work on many of our more critical upgrades), Derek (Dedicated documentation writer), Dmitry, Frode, Gareth, Jarom (dedicated SRE), Joe (Windows expertise), Kirill (seasoned SRE and test engineer), Megan (senior developer), Pedro (senior member of the team, built much of our test infrastructure), Sage (release manager), Shane (Windows expertise), Tyler (works diligently on Salt Cloud), Wayne (keeps track of release quality), Tom (our founder), Moe (overall management)
+- Goals:
+     - Merge fast and confidently
+     - Give community more of a say in work and direction
+     - Understand what is going on
+     - Improve quality and code base stability
+     - Ease and accelerate onboarding
+
 Process: today's reality vs. tomorrow's ambition
 Level Set: The Salt Method
 Personas
