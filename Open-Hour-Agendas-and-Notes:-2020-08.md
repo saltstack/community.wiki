@@ -65,7 +65,7 @@ Process: today's reality vs. tomorrow's ambition
           - Complete code audit performed every one to two years
           - Security mailing lists
 
-Community comment & questions
+## Open discussion and questions
 - How can a user update on a stable release cadence?
      - Published cadence (Feb, Jun, Oct) for Salt Open and Enterprise Product suite
      - Support updates: Mar-May, Jul-Sep, Nov
