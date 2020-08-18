@@ -12,7 +12,7 @@ Community Manager Cassandra Faris
 
 ## Dedicated topic: Release process and strategy FAQs
 SaltStack SVP of Engineering, Moe Anderson
-_Thank you to SaltStack UX Designer Serena Jolley for creating these notes in realtime_
+- _Thank you to SaltStack UX Designer Serena Jolley for creating these notes in realtime_
 
 Salt Open vision, mission, goals, commitment
 - Vision: To establish the community-built Salt Open software as the leading platform for Infrastructure Automation and Management
