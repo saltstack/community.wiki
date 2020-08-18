@@ -1,3 +1,10 @@
+# 2020-08-20
+
+- Salt news and updates
+- Switch to PyTest
+- Working Groups: leadership changes, inactive groups, and suggested new groups
+- Open discussion and questions 
+
 # 2020-08-13
 
 - Salt news and updates
