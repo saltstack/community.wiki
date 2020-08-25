@@ -1,6 +1,14 @@
 # 2020-08-20
 
 - Salt news and updates
+- SaltConf 20 Virtual
+- PR: Cleanup calculation of template sls/tpl context (https://github.com/saltstack/salt/pull/58238)
+- Upcoming SEP: Support checking/modifying the return of state.module.run (https://github.com/saltstack/salt/issues/58114)
+- Open discussion and questions 
+
+# 2020-08-20
+
+- Salt news and updates
 - Switch to PyTest
 - Working Groups: leadership changes, inactive groups, and suggested new groups
 - Open discussion and questions 
