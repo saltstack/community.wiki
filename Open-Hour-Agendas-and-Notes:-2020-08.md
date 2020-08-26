@@ -10,7 +10,7 @@ _Open Hour meeting videos are available on [YouTube](https://www.youtube.com/pla
 
 # 2020-08-20
 
-Agenda & Video Link
+Agenda and Video Link
 - Salt news and updates
 - Switch to PyTest
 - Working Groups: leadership changes, inactive groups, and suggested new groups
