@@ -1,4 +1,4 @@
-_Open Hour meeting videos are available on [YouTube](https://www.youtube.com/watch?v=a2jF8wdz-Nc&list=PL9svBjLDUl_-XfmQSCgE_uislHD_rRKfu). Starting with the August 20 video, there are timestamps to mark where each topic begins._
+_Open Hour meeting videos are available on [YouTube](https://www.youtube.com/playlist?list=PL9svBjLDUl_-XfmQSCgE_uislHD_rRKfu). Starting with the August 20 video, there are timestamps to mark where each topic begins._
 
 # 2020-08-27
 
@@ -10,10 +10,12 @@ _Open Hour meeting videos are available on [YouTube](https://www.youtube.com/wat
 
 # 2020-08-20
 
+Agenda & Video Link
 - Salt news and updates
 - Switch to PyTest
 - Working Groups: leadership changes, inactive groups, and suggested new groups
 - Open discussion and questions 
+- Video: [Salt Community Open Hour 2020-08-20](https://www.youtube.com/watch?v=a2jF8wdz-Nc&list=PL9svBjLDUl_-XfmQSCgE_uislHD_rRKfu)
 
 ## Salt News and Updates
 Community Manager Cassandra Faris
@@ -37,7 +39,6 @@ SaltStack Engineer Pedro Algarvio<br/>_Discussion begins at 2:39 on the video_
 
 ## Working Groups: Leadership Changes, Inactive Groups, and Suggested New Groups
 Community Manager Cassandra Faris<br/>_Discussion begins at 10:40 on the video_
-_Discussion starts at 10:40 on the video_
 - What are Working Groups?
      - A Working Group is a small group of individuals who come together with a common goal and work towards achieving that goal within a predetermined amount of time. 
      - In addition to having repos, each group decides how best to track their own projects.
