@@ -1,4 +1,4 @@
-_Open Hour meeting videos are available on [YouTube](https://www.youtube.com/watch?v=a2jF8wdz-Nc&list=PL9svBjLDUl_-XfmQSCgE_uislHD_rRKfu)._
+_Open Hour meeting videos are available on [YouTube](https://www.youtube.com/watch?v=a2jF8wdz-Nc&list=PL9svBjLDUl_-XfmQSCgE_uislHD_rRKfu). Starting with the August 20 video, there are timestamps to mark where each topic begins._
 
 # 2020-08-27
 
@@ -25,8 +25,7 @@ Community Manager Cassandra Faris
 - In the coming weeks, Salt will switch to PyTest as the only test runner because runtests.py is reaching its end of life. A [blog post](https://community.saltstack.com/blog/pytest-a-journey-of-three-years/) is live on the community site.
 
 ## Switch to PyTest
-SaltStack Engineer Pedro Algarvio 
-_Discussion starts at 2:39 on the video_
+SaltStack Engineer Pedro Algarvio  _Discussion starts at 2:39 on the video_
 - Why are we switching to PyTest?
      - runtests.py served us well, but every time the Salt test suite got a new sub-directory, runtests.py had to be updated in order to pick up those new tests. Often enough, those tests or sub-directories, would be added and never actually run on the CI pipelines because the needed updates to runtests.py were lacking.
      - PyTest is a testing framework that focuses on code reusability through fixtures and is good at giving insight when tests fail. Overall, it's a more powerful testing tool than the custom testrunner we had been using. Finally, this means that the testing suite can be maintained by the whole community vs. maintaining testrunner internally.
