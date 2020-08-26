@@ -1,3 +1,5 @@
+_Open Hour meeting videos are available on [YouTube](https://www.youtube.com/watch?v=a2jF8wdz-Nc&list=PL9svBjLDUl_-XfmQSCgE_uislHD_rRKfu)._
+
 # 2020-08-27
 
 - Salt news and updates
@@ -23,7 +25,8 @@ Community Manager Cassandra Faris
 - In the coming weeks, Salt will switch to PyTest as the only test runner because runtests.py is reaching its end of life. A [blog post](https://community.saltstack.com/blog/pytest-a-journey-of-three-years/) is live on the community site.
 
 ## Switch to PyTest
-SaltStack Engineer Pedro Algarvio
+SaltStack Engineer Pedro Algarvio 
+_Discussion starts at 2:39 on the video_
 - Why are we switching to PyTest?
      - runtests.py served us well, but every time the Salt test suite got a new sub-directory, runtests.py had to be updated in order to pick up those new tests. Often enough, those tests or sub-directories, would be added and never actually run on the CI pipelines because the needed updates to runtests.py were lacking.
      - PyTest is a testing framework that focuses on code reusability through fixtures and is good at giving insight when tests fail. Overall, it's a more powerful testing tool than the custom testrunner we had been using. Finally, this means that the testing suite can be maintained by the whole community vs. maintaining testrunner internally.
@@ -35,10 +38,50 @@ SaltStack Engineer Pedro Algarvio
 
 ## Working Groups: Leadership Changes, Inactive Groups, and Suggested New Groups
 Community Manager Cassandra Faris
-- 
+_Discussion starts at 10:40 on the video_
+- What are Working Groups?
+     - A Working Group is a small group of individuals who come together with a common goal and work towards achieving that goal within a predetermined amount of time. 
+     - In addition to having repos, each group decides how best to track their own projects.
+     - They are a way for Salt community members to lead Salt projects and be part of the development process.
+     - They provide a place where people can contribute to the Salt Open project within their area of interest. Currently, Working Groups exist for Cloud, Documentation, Formulas, MacOS, SSH, Testing, and Windows.
+     - Anyone is welcome to join a Working Group. All they have to do is show up to a meeting. 
+     - Working Groups meet once or twice a month. The meeting schedule is on the [Salt Community Events Calendar](https://calendar.google.com/calendar/embed?src=saltstack.com_md73c3ufcs2eqbsmmnike4em80%40group.calendar.google.com&ctz=America%2FNew_York). Videos from the meetings are uploaded to [YouTube](https://www.youtube.com/watch?v=wCN7NohkJcw&list=PL9svBjLDUl_-GdhanGn-mI3p2oJl_dIkg) for future reference.
+- How is a Working Group formed?
+     - Working Groups are led by a captain who volunteers to lead the group and run its meetings. 
+     - Anyone who has an idea for a Working Group should contact Cassandra. She will help with scheduling and other logistics. 
+     - Working Groups are most successful when they have a focus and goals.
+     - In the last 6 months, community members have suggested and started Working Groups for Formulas and Documentation.
+- Working Group changes
+     - Windows: Shane Lee has stepped away from leading. Markus Kramer is now the leader.
+     - Networking and SSH: These haven't been active for several months.
+- New Working Group suggestion: Kubernetes 
+     - This could be short term and have a specific focus. It's currently in the backlog and has been for some time.
+     - Kubernetes is gaining traction in the broader tech community because people want to simplify their automation. Salt has a good implementation for working with Kubernetes. There are areas where that implementation needs updated, which is something a Working Group could do. 
+     - We want to make sure that what's in Salt aligns with Kubernetes as well as work with it in idem.
+- New Working Group suggestion: Triage
+     - It would focus on learning how the triage process works.
+     - Triage is a good way to learn Salt and how people are using it.
+     - Community suggestions for improving triage are encouraged.
+     - We stream the triage process on [Twitch](https://www.twitch.tv/saltstackinc) Tuesdays at 12:00pm MT/6:00pm UTC.
+- Documentation Working Group
+     - If you have suggestions for areas to improve documentation, please join the group. 
+     - This group is helping plan a Documentation Jam that will run similar to the PR Jam.
+- Testing Working Group
+     - If there's interest, we could organize a Testing Jam.
+- How should we handle inactive Working Groups?
+     - If a group needs deactivated or paused, it should be added to the repo and opened to discussion.
+     - Deactivating Working Groups isn't permanent. 
+- Open Working Group Discussion
+     - Contributor Question: Is there a formal process for changing leadership?
+          - There isn't one now. The tenure for leadership could be tied to release cycles. 
+          - After every new release cycle, the Working Groups should evaluate their priorities and leadership to decide if anything needs changed. This can be an Open Hour topic.
+     - Contributor Suggestion: Heist is under-documented. Does this belong to SSH, Documentation, or somewhere else?
+          - The documentation doesn't get deep enough.
+          - Multiple groups could work together and collaborate. 
 
 ## Open Discussion and Questions 
-Community and Core Team
+Salt Community and Core Team
+_No questions. The group continued conversation about the Working Groups until Open Hour ended._
 
 # 2020-08-13
 
@@ -52,7 +95,7 @@ Community Manager Cassandra Faris
 - Triage is streamed on Twitch every Tuesday at 12:00pm MT/6:00pm UTC.
 - Working Group and Open Hour YouTube videos and August Open Hour notes are now up-to-date.
 
-## Dedicated topic: Release Process and Strategy FAQs
+## Dedicated Topic: Release Process and Strategy FAQs
 SaltStack SVP of Engineering, Moe Anderson
 
 _Thank you to SaltStack UX Designer Serena Jolley for creating these notes in realtime_
