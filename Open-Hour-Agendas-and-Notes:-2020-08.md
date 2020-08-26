@@ -1,4 +1,4 @@
-# 2020-08-20
+# 2020-08-27
 
 - Salt news and updates
 - SaltConf 20 Virtual
