@@ -13,22 +13,31 @@
 - Working Groups: leadership changes, inactive groups, and suggested new groups
 - Open discussion and questions 
 
-## Salt news and updates
+## Salt News and Updates
 Community Manager Cassandra Faris
 - Cassandra is speaking on "Business & Tech: A Communication Guide" at [Code PaLOUsa](http://www.codepalousa.com/) on August 27.
 - Upcoming online tech conferences that may be of interest: [GetWITIt](https://getwitit.org/witcon2020/) (September 29-October 1) and [cdCOn](https://events.linuxfoundation.org/cdcon/) (Linux Foundation, October 7-8). 
 - Core Team focus for the week: 
-     - Development: Planned tech debt issues
-     - Community: Working on the new contributor greeting and orientation process
+     - Development: Planned tech debt issues.
+     - Community: Working on the new contributor greeting and orientation process.
 - In the coming weeks, Salt will switch to PyTest as the only test runner because runtests.py is reaching its end of life. A [blog post](https://community.saltstack.com/blog/pytest-a-journey-of-three-years/) is live on the community site.
 
 ## Switch to PyTest
 SaltStack Engineer Pedro Algarvio
+- Why are we switching to PyTest?
+     - runtests.py served us well, but every time the Salt test suite got a new sub-directory, runtests.py had to be updated in order to pick up those new tests. Often enough, those tests or sub-directories, would be added and never actually run on the CI pipelines because the needed updates to runtests.py were lacking.
+     - PyTest is a testing framework that focuses on code reusability through fixtures and is good at giving insight when tests fail. Overall, it's a more powerful testing tool than the custom testrunner we had been using. Finally, this means that the testing suite can be maintained by the whole community vs. maintaining testrunner internally.
+- Additional details:
+     - We are migrating some slow tests to PyTest.
+     - Community members are already using PyTest.
+     - SaltStack is making overall changes to the testing process.
+- So far, feedback about the switch to PyTest is positive.
 
-## Working Groups: leadership changes, inactive groups, and suggested new groups
+## Working Groups: Leadership Changes, Inactive Groups, and Suggested New Groups
 Community Manager Cassandra Faris
+- 
 
-## Open discussion and questions 
+## Open Discussion and Questions 
 Community and Core Team
 
 # 2020-08-13
@@ -37,13 +46,13 @@ Community and Core Team
 - Release process and strategy FAQs
 - Open discussion and questions
 
-## Salt news and updates
+## Salt News and Updates
 Community Manager Cassandra Faris
 - Meetup speakers and topics are needed. If you're interested in speaking or know of a good speaker, contact Cassandra.
 - Triage is streamed on Twitch every Tuesday at 12:00pm MT/6:00pm UTC.
 - Working Group and Open Hour YouTube videos and August Open Hour notes are now up-to-date.
 
-## Dedicated topic: Release process and strategy FAQs
+## Dedicated topic: Release Process and Strategy FAQs
 SaltStack SVP of Engineering, Moe Anderson
 
 _Thank you to SaltStack UX Designer Serena Jolley for creating these notes in realtime_
@@ -99,7 +108,7 @@ Process: today's reality vs. tomorrow's ambition
           - Complete code audit performed every one to two years
           - Security mailing lists
 
-## Open discussion and questions
+## Open Discussion and Questions
 - How can a user update on a stable release cadence?
      - Published cadence (Feb, Jun, Oct) for Salt Open and Enterprise Product suite
      - Support updates: Mar-May, Jul-Sep, Nov
@@ -144,7 +153,7 @@ Process: today's reality vs. tomorrow's ambition
 - Contributor Guide: planned updates and discussion of what to include
 - Open discussion and questions
 
-## Salt news and updates
+## Salt News and Updates
 Community Manager Cassandra Faris
 - The next several Open Hours will have a featured topic based on community conversations and frequently asked questions
      - August 6: Salt Contributor Guide and documentation
@@ -153,7 +162,7 @@ Community Manager Cassandra Faris
 - We're looking for meetup speakers. The topics can be on how you're using Salt as well as general SecOps and DevOps topics. Contact Cassandra if you have an idea for a talk or want to be part of a panel discussion. 
 - The newest addition to our Twitch is Tuesday Triage. Log in to follow along and learn at 12:00pm MT/6:00pm UTC. 
 
-## Sodium Point release: status update and what's included
+## Sodium Point Release: Status Update and What's Included
 SaltStack Project Manager Sage Robins
 - The point release is scheduled to be out on August 6 by 3:00pm MT/9:00pm UTC. 
 - The release was delayed because the development team found a problem where the Salt API wasn't starting. This release was delayed to a bug found late in the RC process that caused Salt-api to fail to start. While fixing the bug, the team found a problem with the manual process and made a mistake in not getting all PRs labeled for the Point Release, causing the additional delay. 
@@ -162,7 +171,7 @@ SaltStack Project Manager Sage Robins
      - Bugfix release
      - It fixes many Python 3 and Salt call issues
 
-## PR Jam recap
+## PR Jam Recap
 Community Manager Cassandra Faris
 - Our first PR Jam was a success! We cleaned out the backlog and determined that some things in it were redundant or no longer needed. This allowed us to focus on the things that are needed. Moving forward, a smaller backlog will make it easier to manage PRs and take care of them more quickly. We set out with a goal to port 50 of the ~248 PRs in the backlog. When the event wrapped up, we'd ported 123 PRs.
 - PR Jam Stats 
@@ -173,7 +182,7 @@ Community Manager Cassandra Faris
      - Total Number of PRs Ported Today: 123
 - We wrapped up with an excellent retrospective and some talks and discussion about the future of Salt. We plan to do a Documentation Jam in early September and hold additional PR Jams in the future. Thank you to all who participated!
 
-## Contributor Guide: planned updates and discussion of what to include
+## Contributor Guide: Planned Updates and Discussion of What to Include
 SaltStack Project Manager Sage Robins and Technical Writers Alyssa Rock and Derek Ardolf
 - Docs Jam
      - The Docs Jam will focus on getting use case examples detailed on modules that people are using every day. We want to create documentation around that. 
@@ -184,7 +193,7 @@ SaltStack Project Manager Sage Robins and Technical Writers Alyssa Rock and Dere
 - Anyone who is interested is welcome to attend the Documentation Working Group every two weeks at 12pm MT/6pm UTC. Full details are on the [Salt Community Events Calendar](https://calendar.google.com/calendar/embed?src=saltstack.com_md73c3ufcs2eqbsmmnike4em80%40group.calendar.google.com&ctz=America%2FNew_York).
 
 
-## Open discussion and questions
+## Open Discussion and Questions
 Community and Core Team
 - Contributor Question: When will the new Community Wiki come out?
      - The wiki and community site are the 2 main sources of community information. The community site is more for blogs and events. 
