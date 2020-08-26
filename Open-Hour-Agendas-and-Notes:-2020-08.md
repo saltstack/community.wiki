@@ -80,8 +80,8 @@ Community Manager Cassandra Faris<br/>_Discussion begins at 10:40 on the video_
           - Multiple groups could work together and collaborate. 
 
 ## Open Discussion and Questions 
-Salt Community and Core Team
-_No questions. The group continued conversation about the Working Groups until Open Hour ended._
+Salt Community and Core Team</br>
+_N/A. The group continued conversation about the Working Groups until Open Hour ended._
 
 # 2020-08-13
 
