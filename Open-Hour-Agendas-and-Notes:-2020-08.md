@@ -81,7 +81,7 @@ Community Manager Cassandra Faris<br/>_Discussion begins at 10:40 on the video_
 
 ## Open Discussion and Questions 
 Salt Community and Core Team
-- There were no questions. The group continued discussing Working Groups until Open Hour ended._
+- _There were no general questions. The group continued discussing Working Groups until Open Hour ended._
 
 # 2020-08-13
 
