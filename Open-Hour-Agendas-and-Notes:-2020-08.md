@@ -25,7 +25,7 @@ Community Manager Cassandra Faris
 - In the coming weeks, Salt will switch to PyTest as the only test runner because runtests.py is reaching its end of life. A [blog post](https://community.saltstack.com/blog/pytest-a-journey-of-three-years/) is live on the community site.
 
 ## Switch to PyTest
-SaltStack Engineer Pedro Algarvio<br/>Discussion starts at 2:39 on the video_
+SaltStack Engineer Pedro Algarvio<br/>_Discussion begins at 2:39 on the video_
 - Why are we switching to PyTest?
      - runtests.py served us well, but every time the Salt test suite got a new sub-directory, runtests.py had to be updated in order to pick up those new tests. Often enough, those tests or sub-directories, would be added and never actually run on the CI pipelines because the needed updates to runtests.py were lacking.
      - PyTest is a testing framework that focuses on code reusability through fixtures and is good at giving insight when tests fail. Overall, it's a more powerful testing tool than the custom testrunner we had been using. Finally, this means that the testing suite can be maintained by the whole community vs. maintaining testrunner internally.
@@ -36,7 +36,7 @@ SaltStack Engineer Pedro Algarvio<br/>Discussion starts at 2:39 on the video_
 - So far, feedback about the switch to PyTest is positive.
 
 ## Working Groups: Leadership Changes, Inactive Groups, and Suggested New Groups
-Community Manager Cassandra Faris
+Community Manager Cassandra Faris<br/>_Discussion begins at 10:40 on the video_
 _Discussion starts at 10:40 on the video_
 - What are Working Groups?
      - A Working Group is a small group of individuals who come together with a common goal and work towards achieving that goal within a predetermined amount of time. 
