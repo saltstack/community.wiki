@@ -13,6 +13,24 @@
 - Working Groups: leadership changes, inactive groups, and suggested new groups
 - Open discussion and questions 
 
+## Salt news and updates
+Community Manager Cassandra Faris
+- Cassandra is speaking on "Business & Tech: A Communication Guide" at [Code PaLOUsa](http://www.codepalousa.com/) on August 27.
+- Upcoming online tech conferences that may be of interest: [GetWITIt](https://getwitit.org/witcon2020/) (September 29-October 1) and [cdCOn](https://events.linuxfoundation.org/cdcon/) (Linux Foundation, October 7-8). 
+- Core Team focus for the week: 
+     - Development: Planned tech debt issues
+     - Community: Working on the new contributor greeting and orientation process
+- In the coming weeks, Salt will switch to PyTest as the only test runner because runtests.py is reaching its end of life. A [blog post](https://community.saltstack.com/blog/pytest-a-journey-of-three-years/) is live on the community site.
+
+## Switch to PyTest
+SaltStack Engineer Pedro Algarvio
+
+## Working Groups: leadership changes, inactive groups, and suggested new groups
+Community Manager Cassandra Faris
+
+## Open discussion and questions 
+Community and Core Team
+
 # 2020-08-13
 
 - Salt news and updates
