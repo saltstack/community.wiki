@@ -4,7 +4,7 @@ _Open Hour meeting videos are available on [YouTube](https://www.youtube.com/pla
 
 Agenda and Video Link
 - Salt news, updates, and SaltConf 20 Virtual
-- SEP 33: Add runtime registers to Salt: https://github.com/saltstack/salt-enhancement-proposals/pull/33
+- SEP 33: Add runtime registers to Salt
 - New contributor greeting & experience
 - Community Advisory Board planning
 - Open community discussion & questions
