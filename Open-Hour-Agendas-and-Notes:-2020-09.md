@@ -56,7 +56,7 @@ Salt Community and Core Team<br/>_Discussion begins at 13:57 on the video_
      - What is Salt? How is it different from other projects in the same space?
      - What is the development and PR process and timeline?
      - Who are our personas? What might they need?
-- Community member suggestions for new contributor info _Quotes taken directly from contributor comments in Zoom and Twitch chat and verbal discussion_: 
+- Community member suggestions for new contributor info _(Quotes taken directly from contributor comments in Zoom and Twitch chat and verbal discussion)_: 
      - "Continuing the current top of new Salt user instead of new developer. IMHO one issue I have is the workflow of developing new Salt code. The normal process of commit to a git repo in a branch, and then testing it on a Salt master is a bad workflow while developing. I found salt-ssh to be a far better workflow, but I also consider salt-ssh to be the redheaded step child of the Salt project. Improving salt-ssh to make it more usable would be great. I was just running into a new feature from 3000, jinja.load_map, and found it doesn't work with salt-ssh, because of the extra_refs issue. There are many other salt-ssh-isms that get in the way".
      - "The current workflow is slow, hard to iterate quickly, and hard to debug. For someone that is not a python expert, and needs to test constantly to see what they're doing is correct, it takes like 5-10 minutes to iterate a change…. Perhaps a guide on setting up a salt development environment that makes it easier to quickly iterate through writing modules, etc".
      - "Examples are way too basic. Need more "howto" advanced guides Write an external pillar? When to use them? Formulas are *terrible* to digest for a newcomer".
