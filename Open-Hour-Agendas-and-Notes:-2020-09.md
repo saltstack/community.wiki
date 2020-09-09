@@ -49,9 +49,11 @@ SaltStack Community Manager <br/>_Discussion begins at 7:22 on the video_
      - Helps more voices be heard.
      - Provide leadership and community representation. 
 
-## New Contributor Greeting and Experience
+## New Contributor Greeting, Experience, and Unit Test Discussion
 Salt Community and Core Team<br/>_Discussion begins at 13:57 on the video_
-- Overview: We're trying to improve the new contributor experience by telling new contributors what to expect after submitting their first PR or issue. In addition to acknowledging the new contribution, we want to provide them with some useful Salt resources. To do this, we're creating a greeting bot that will automatically comment on new contributions in GitHub. We want the bot to be useful and want community feedback on what it should say. 
+- Overview: We're trying to improve the new contributor experience by telling new contributors what to expect after submitting their first PR or issue. In addition to acknowledging the new contribution, we want to provide them with some useful Salt resources. 
+     - We're creating a greeting bot that will automatically comment on new contributions in GitHub. We want the bot to be useful and want community feedback on what it should say. 
+     - We also want to know what information new contributors need when they begin working on the project. Like documentation improvements, this is going to be an ongoing project. Today's discussion will help determine which improvements to focus on first.
 - Basic information new contributors need:
      - What is Salt? How is it different from other projects in the same space?
      - What is the development and PR process and timeline?
@@ -75,5 +77,5 @@ Some of the things mentioned like clear documentation, easy to find documentatio
      - Test clinics are a great place to start learning tests. Those occur on Twitch every Tuesday at 1:00pm MT/7:00pm UTC and Thursday at 9:00am MT/3:00pm UTC. Join a clinic for help with your tests or hands-on assistance working through them. 
 
 ## Open Community Discussion and Questions
-SaltStack _____<br/>_Discussion begins at ____ on the video_
-
+Salt Community and Core Team
+- _There were no general questions. The group continued discussing the new contributor experience until Open Hour ended._
