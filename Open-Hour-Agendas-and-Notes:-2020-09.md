@@ -1,5 +1,13 @@
 _Open Hour meeting videos are available on [YouTube](https://www.youtube.com/playlist?list=PL9svBjLDUl_-XfmQSCgE_uislHD_rRKfu). Starting with the August 20, 2020 video, there are timestamps to mark where each topic discussion begins._
 
+# 2020-09-10
+
+Agenda
+- Salt news, updates, and SaltConf 20 Virtual
+- Community Advisory Board 
+- SEP 34: [Package Salt with Tiamat](https://github.com/saltstack/salt-enhancement-proposals/pull/34)
+- Open community discussion & questions 
+
 # 2020-09-03
 
 Agenda and Video Link
