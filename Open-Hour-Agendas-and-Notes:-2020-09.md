@@ -12,6 +12,22 @@ Agenda and Video Link
 
 ## Salt News and Updates
 Community Manager Cassandra Faris
+- Triage added to Twitch streams.
+- Releases, SEPs, and Updates. 
+     - Core Team Focus
+          - Development: Continued work on tech debt, ZeroMQ work, label and potential SEP discussions.
+          - Community:  Continued work on the new contributor greeting and orientation tools, Docs Jam planning.
+     - A new [Salt-Enhancement Proposal (SEP)] (https://github.com/bryceml/salt-enhancement-proposals/blob/package-salt-with-tiamat/package-salt-with-tiamat.md)on packaging Salt with Tiamat is available for discussion and review.
+
+In the coming weeks, Salt will switch to PyTest as the only test runner because runtests.py is reaching its end of life. A blog post is live on the community site: https://community.saltstack.com/blog/pytest-a-journey-of-three-years/
+
+Events
+Docs Jam setup clinic Sep. 30
+Docs Jam Oct. 7
+SaltConf Virtual: Oct. 29
+The Call for Proposals (CFP) is open to anyone who would like to give a talk. Tell us the cool stuff you're doing with Salt. 
+Proposal submission form https://forms.gle/V5pMDiWnV9YRFtNJ6
+If you need ideas for talks or help writing your proposal, reach out to Cassandra.
 
 ## SEP 33: Add runtime registers to Salt 
 SaltStack _____<br/>_Discussion begins at ____ on the video_
