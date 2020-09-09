@@ -2,9 +2,27 @@ _Open Hour meeting videos are available on [YouTube](https://www.youtube.com/pla
 
 # 2020-09-03
 
-- Salt news & updates
-- SaltConf 20 Virtual
+Agenda and Video Link
+- Salt news, updates, and SaltConf 20 Virtual
 - SEP 33: Add runtime registers to Salt: https://github.com/saltstack/salt-enhancement-proposals/pull/33
 - New contributor greeting & experience
 - Community Advisory Board planning
 - Open community discussion & questions
+- Meeting video: [Salt Community Open Hour 2020-09-03](https://youtu.be/3qgBLgrAIz0)
+
+## Salt News and Updates
+Community Manager Cassandra Faris
+
+## SEP 33: Add runtime registers to Salt 
+SaltStack _____<br/>_Discussion begins at ____ on the video_
+- The SEP is available [here](https://github.com/saltstack/salt-enhancement-proposals/pull/33).
+
+## New contributor greeting & experience
+SaltStack _____<br/>_Discussion begins at ____ on the video_
+
+## Community Advisory Board planning
+SaltStack _____<br/>_Discussion begins at ____ on the video_
+
+## Open community discussion & questions
+SaltStack _____<br/>_Discussion begins at ____ on the video_
+
