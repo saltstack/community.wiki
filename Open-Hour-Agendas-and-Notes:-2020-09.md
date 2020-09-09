@@ -17,7 +17,7 @@ Community Manager Cassandra Faris
      - Core Team Focus
           - Development: Continued work on tech debt, ZeroMQ work, label and potential SEP discussions.
           - Community:  Continued work on the new contributor greeting and orientation tools, Docs Jam planning.
-     - A new [Salt-Enhancement Proposal (SEP)] (https://github.com/bryceml/salt-enhancement-proposals/blob/package-salt-with-tiamat/package-salt-with-tiamat.md)on packaging Salt with Tiamat is available for discussion and review.
+     - A new Salt-Enhancement Proposal (SEP) on [packaging Salt with Tiamat](https://github.com/bryceml/salt-enhancement-proposals/blob/package-salt-with-tiamat/package-salt-with-tiamat.md) is available for discussion and review.
 
 In the coming weeks, Salt will switch to PyTest as the only test runner because runtests.py is reaching its end of life. A blog post is live on the community site: https://community.saltstack.com/blog/pytest-a-journey-of-three-years/
 
