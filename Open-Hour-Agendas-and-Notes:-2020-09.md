@@ -28,7 +28,7 @@ Community Manager Cassandra Faris
      - If you need ideas for talks or help writing your proposal, reach out to Cassandra.
 
 ## SEP 33: Add runtime registers to Salt 
-SaltStack _____<br/>_Discussion begins at ____ on the video_
+SaltStack Project Manager Sage Robins<br/>_Discussion begins at 3:05 on the video_
 - The SEP is available [here](https://github.com/saltstack/salt-enhancement-proposals/pull/33).
 
 ## New contributor greeting & experience
