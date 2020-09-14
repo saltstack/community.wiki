@@ -1,8 +1,8 @@
 # Week of 2020-09-14
 
 ## Releases, SEPs, and Updates
-- SEP: Add runtime registers to Salt: https://github.com/saltstack/salt-enhancement-proposals/pull/33
-- SEP: Package Salt with Tiamat: https://github.com/saltstack/salt-enhancement-proposals/pull/34
+- SEP: Add runtime registers to Salt: https://github.com/saltstack/salt-enhancement-proposals/pull/33.
+- SEP: Package Salt with Tiamat: https://github.com/saltstack/salt-enhancement-proposals/pull/34.
 
 ## Core Team Focus
 - Development: Focusing on ZD issues, resolving bugs, and work on UFW rules feature.
@@ -18,7 +18,7 @@
 ## Working Groups (More info is available at https://github.com/saltstack/community)
 - Windows: Tuesday at 9:30am MT/3:30pm UTC. Join us at https://zoom.us/j/391793892.
 - MacOS: Tuesday at 11:00am MT/5:00pm UTC. Join us at https://zoom.us/j/608412316.
-- Documentation: Thursday at 12:00pm MT/6:00pm UTC. Join us https://zoom.us/j/255089953
+- Documentation: Thursday at 12:00pm MT/6:00pm UTC. Join us https://zoom.us/j/255089953.
 
 # Week of 2020-08-24
 
