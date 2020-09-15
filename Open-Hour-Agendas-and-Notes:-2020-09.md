@@ -1,5 +1,13 @@
 _Open Hour meeting videos are available on [YouTube](https://www.youtube.com/playlist?list=PL9svBjLDUl_-XfmQSCgE_uislHD_rRKfu). Starting with the August 20, 2020 video, there are timestamps to mark where each topic discussion begins._
 
+# 2020-09-17
+- Salt news, updates, and SaltConf 20 Virtual
+- [Salt Enhancement Proposal (SEP) 25](https://github.com/saltstack/salt-enhancement-proposals/pull/33): Add runtime registers to Salt
+- [Salt Enhancement Proposal (SEP) 26](https://github.com/saltstack/salt-enhancement-proposals/pull/34): Package Salt with Tiamat
+- Big Feature Roadmap: PyTest
+- Big Feature Roadmap: Validate and Sanitize
+- Open community discussion & questions
+
 # 2020-09-10
 
 Agenda
