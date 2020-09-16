@@ -37,7 +37,7 @@ Agenda and Video Link
 - New contributor greeting & experience
 - Community Advisory Board planning
 - Open community discussion & questions
-- Meeting video: [Salt Community Open Hour 2020-09-03](https://youtu.be/3qgBLgrAIz0)
+- [Meeting video 2020-09-03](https://youtu.be/3qgBLgrAIz0)
 
 ## Salt News and Updates
 Community Manager Cassandra Faris
