@@ -15,7 +15,7 @@ Agenda
 - Community Advisory Board 
 - [Salt Enhancement Proposal (SEP) 26](https://github.com/saltstack/salt-enhancement-proposals/pull/34): Package Salt with Tiamat
 - Open community discussion & questions 
-- Meeting video: [Salt Community Open Hour 2020-09-10](https://www.youtube.com/watch?v=OhHujOUIchs&feature=youtu.be)
+- [Meeting video 2020-09-10](https://www.youtube.com/watch?v=OhHujOUIchs&feature=youtu.be)
 
 ## Salt News and Updates
 Community Manager Cassandra Faris
