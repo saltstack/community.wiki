@@ -13,7 +13,7 @@ _Open Hour meeting videos are available on [YouTube](https://www.youtube.com/pla
 Agenda
 - Salt news, updates, and SaltConf 20 Virtual
 - Community Advisory Board 
-- SEP 34: [Package Salt with Tiamat](https://github.com/saltstack/salt-enhancement-proposals/pull/34)
+- [Salt Enhancement Proposal (SEP) 26](https://github.com/saltstack/salt-enhancement-proposals/pull/34): Package Salt with Tiamat
 - Open community discussion & questions 
 - Meeting video: [Salt Community Open Hour 2020-09-10](https://www.youtube.com/watch?v=OhHujOUIchs&feature=youtu.be)
 
@@ -33,7 +33,7 @@ Salt Community and Core Team
 
 Agenda and Video Link
 - Salt news, updates, and SaltConf 20 Virtual
-- SEP 33: Add runtime registers to Salt
+- SEP 25: Add runtime registers to Salt
 - New contributor greeting & experience
 - Community Advisory Board planning
 - Open community discussion & questions
@@ -56,7 +56,7 @@ Community Manager Cassandra Faris
      - Proposal submission form https://forms.gle/V5pMDiWnV9YRFtNJ6
      - If you need ideas for talks or help writing your proposal, reach out to Cassandra.
 
-## SEP 33: Add Runtime Registers to Salt 
+## SEP 25: Add Runtime Registers to Salt 
 SaltStack Project Manager Sage Robins<br/>_Discussion begins at 3:05 on the video_
 - The SEP is available [here](https://github.com/saltstack/salt-enhancement-proposals/pull/33).
 - The SEP is in its initial stage. Its author is going to review it again but can't join an Open Hour to discuss due to time zone constraints. 
