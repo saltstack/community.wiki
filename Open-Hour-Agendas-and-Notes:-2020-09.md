@@ -15,6 +15,19 @@ Agenda
 - Community Advisory Board 
 - SEP 34: [Package Salt with Tiamat](https://github.com/saltstack/salt-enhancement-proposals/pull/34)
 - Open community discussion & questions 
+- Meeting video: [Salt Community Open Hour 2020-09-10](https://www.youtube.com/watch?v=OhHujOUIchs&feature=youtu.be)
+
+## Salt News and Updates
+Community Manager Cassandra Faris
+
+## Community Advisory Board
+Salt Community and Core Team<br/>_Discussion begins at ____ on the video_
+
+## SEP 34: Package Salt with Tiamat
+SaltStack Engineers Bryce Larson and David Murphy<br/>_Discussion begins at ____ on the video_
+
+## Open Community Discussion and Questions
+Salt Community and Core Team
 
 # 2020-09-03
 
@@ -50,7 +63,7 @@ SaltStack Project Manager Sage Robins<br/>_Discussion begins at 3:05 on the vide
 - If a SEP author wants to have a live discussion, we can schedule that. SEP discussions can work well with asynchronous communication. 
 
 ## Community Advisory Board Planning
-SaltStack Community Manager <br/>_Discussion begins at 7:22 on the video_
+SaltStack Community Manager Cassandra Faris<br/>_Discussion begins at 7:22 on the video_
 - We are in the early stages of creating a Community Advisory Board. 
      - We would like to hear what the community would like from this board.
      - At this moment, we're doing research and discussing what the Board would do.
