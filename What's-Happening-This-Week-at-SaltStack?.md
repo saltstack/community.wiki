@@ -1,7 +1,7 @@
 # Week of 2020-09-21
 
 ## Releases, SEPs, and Updates
-️- Magnesium Code Freeze Date Change: We did a review on Friday and want to make sure a few critical things get in, so we're pushing the code freeze back. We'll be sharing the new date this week. The release date will stay the same.
+- Magnesium Code Freeze Date Change: We did a review on Friday and want to make sure a few critical things get in, so we're pushing the code freeze back. We'll be sharing the new date this week. The release date will stay the same.
 - SEP: Add runtime registers to Salt: https://github.com/saltstack/salt-enhancement-proposals/pull/33
 - SEP: Package Salt with Tiamat: https://github.com/saltstack/salt-enhancement-proposals/pull/34
 
