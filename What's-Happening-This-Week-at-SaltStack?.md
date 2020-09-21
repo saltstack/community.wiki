@@ -1,3 +1,25 @@
+# Week of 2020-09-21
+
+## Releases, SEPs, and Updates
+️- Magnesium Code Freeze Date Change: We did a review on Friday and want to make sure a few critical things get in, so we're pushing the code freeze back. We'll be sharing the new date this week. The release date will stay the same.
+- SEP: Add runtime registers to Salt: https://github.com/saltstack/salt-enhancement-proposals/pull/33
+- SEP: Package Salt with Tiamat: https://github.com/saltstack/salt-enhancement-proposals/pull/34
+
+## Core Team Focus
+- Development: Finalizing everything for the Magnesium code freeze.
+- Community: Creating an Advisory Board SEP.
+
+## Events
+- Twitch R&D Stream (https://www.twitch.tv/saltstackinc): Monday and Friday at 1:00pm MT/7:00pm UTC with SaltStack Engineer @Akmod.
+- Twitch Testing Stream: Tuesday at 1:00pm MT/7:00pm UTC and Thursday at 11:00am MT/5:00pm UTC with SaltStack Engineer @Wayne.
+- Twitch Triage Stream: Tuesday at 12:00pm MT/6:00pm UTC with Open Team members.
+- Community Open Hour: Thursday at 11:00am MT/5:00pm UTC on via Zoom and Twitch with SaltStack Community Manager Cassandra Faris. Please submit topic suggestions via Slack, IRC, or the Google Form before Tuesday afternoon.
+- SaltConf 20 Call for Speakers closes today. Submit your talk proposals and join us.
+- Documentation Jam: October 7 at 9amMT/3pm UTC. Preparation guidelines and event details are coming soon.
+
+## Working Groups (More info is available at https://github.com/saltstack/community)
+- Formulas: Tuesday at 9:00am MT/3:00pm UTC. Join us at https://saltstack.zoom.us/j/623746344.
+
 # Week of 2020-09-14
 
 ## Releases, SEPs, and Updates
