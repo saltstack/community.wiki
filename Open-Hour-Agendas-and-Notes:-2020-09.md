@@ -1,5 +1,12 @@
 _Open Hour meeting videos are available on [YouTube](https://www.youtube.com/playlist?list=PL9svBjLDUl_-XfmQSCgE_uislHD_rRKfu). Starting with the August 20, 2020 video, there are timestamps to mark where each topic discussion begins._
 
+# 2020-09-24
+- Salt news, updates, Docs Jam, and SaltConf
+- Existing Salt Enhancement Proposals: (SEP) 25: Add runtime registers to Salt and Salt (SEP) 26: Package Salt with Tiamat
+- New SEP 27: Create a Community Advisory Board
+- Contributor topic request: Saltclass state and support, revisiting and discussing this issue: https://github.com/saltstack/salt/pull/52407
+- Open community discussion & questions
+
 # 2020-09-17
 - Salt news, updates, and SaltConf 20 Virtual
 - [Salt Enhancement Proposal (SEP) 25](https://github.com/saltstack/salt-enhancement-proposals/pull/33): Add runtime registers to Salt
