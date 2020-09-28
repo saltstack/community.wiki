@@ -14,9 +14,9 @@
 ## Events
 - [Twitch Test Clinic](https://www.twitch.tv/saltstackinc): Tuesday at 1:00pm MT/7:00pm UTC and Thursday at 11:00am MT/5:00pm UTC with SaltStack Engineer @Wayne.
 - [Twitch Triage Stream](https://www.twitch.tv/saltstackinc): Tuesday at 12:00pm MT/6:00pm UTC with Open Team members.
-- Community Open Hour: Thursday at 11:00am MT/5:00pm UTC on via Zoom and Twitch with SaltStack Community Manager Cassandra Faris. Please submit topic suggestions via Slack, IRC, or the Google Form before Tuesday afternoon.
-- Documentation Clinic: September 30 at 10:00am MT/4:00pm UTC. For more details and free registration, visit the Salt Community Site.
-- Documentation Jam: October 7 at 9:00amMT/3:00pm UTC. Preparation guidelines, event details, and free registration are on the Salt Community Site.
+- [Community Open Hour](https://github.com/saltstack/community/wiki/About-the-Salt-Community-Open-Hour): Thursday at 11:00am MT/5:00pm UTC on via Zoom and Twitch with SaltStack Community Manager Cassandra Faris. Please submit topic suggestions via Slack, IRC, or the [Google Form](https://docs.google.com/forms/d/1rA5C3fRmOAelNng0jcsPcs6TUeoCJRh-rng-NtDY_eM/edit?gxids=7628) before Tuesday afternoon.
+- [Documentation Clinic](https://www.saltstack.com/lp/salt-community-documentation-clinic/): September 30 at 10:00am MT/4:00pm UTC. For more details and free registration, visit the Salt Community Site.
+- [Documentation Jam](https://www.saltstack.com/salt-community-documentation-jam/): October 7 at 9:00amMT/3:00pm UTC. Preparation guidelines, event details, and free registration are on the Salt Community Site.
 - SaltConf 20: October 29. Registration is open. Details are available at https://saltconf.com/ and will be updated as we finalize the agenda and schedule.
 
 ## Working Groups (More info is available at https://github.com/saltstack/community)
@@ -26,8 +26,8 @@
 
 ## Releases, SEPs, and Updates
 - Magnesium Code Freeze Date Change: We did a review on Friday and want to make sure a few critical things get in, so we're pushing the code freeze back. We'll be sharing the new date this week. The release date will stay the same.
-- SEP: Add runtime registers to Salt: https://github.com/saltstack/salt-enhancement-proposals/pull/33
-- SEP: Package Salt with Tiamat: https://github.com/saltstack/salt-enhancement-proposals/pull/34
+- [SEP 25](https://github.com/saltstack/salt-enhancement-proposals/pull/33): Add runtime registers to Salt 
+- [SEP 26](https://github.com/saltstack/salt-enhancement-proposals/pull/34): Package Salt with Tiamat 
 
 ## Core Team Focus
 - Development: Finalizing everything for the Magnesium code freeze.
