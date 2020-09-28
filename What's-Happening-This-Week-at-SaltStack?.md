@@ -13,7 +13,7 @@
 
 ## Events
 - [Twitch Test Clinic](https://www.twitch.tv/saltstackinc): Tuesday at 1:00pm MT/7:00pm UTC and Thursday at 11:00am MT/5:00pm UTC with SaltStack Engineer @Wayne.
-- [Twitch Triage Stream] (https://www.twitch.tv/saltstackinc): Tuesday at 12:00pm MT/6:00pm UTC with Open Team members.
+- [Twitch Triage Stream](https://www.twitch.tv/saltstackinc): Tuesday at 12:00pm MT/6:00pm UTC with Open Team members.
 - Community Open Hour: Thursday at 11:00am MT/5:00pm UTC on via Zoom and Twitch with SaltStack Community Manager Cassandra Faris. Please submit topic suggestions via Slack, IRC, or the Google Form before Tuesday afternoon.
 - Documentation Clinic: September 30 at 10:00am MT/4:00pm UTC. For more details and free registration, visit the Salt Community Site.
 - Documentation Jam: October 7 at 9:00amMT/3:00pm UTC. Preparation guidelines, event details, and free registration are on the Salt Community Site.
