@@ -2,8 +2,8 @@
 
 ## Releases, SEPs, and Updates
 - Magnesium Code Freeze Date: September 29.
-- SEP 25: Add runtime registers to Salt.
-- SEP 26: Package Salt with Tiamat.
+- [SEP 25](https://github.com/saltstack/salt-enhancement-proposals/pull/33): Add runtime registers to Salt.
+- [SEP 26](https://github.com/saltstack/salt-enhancement-proposals/pull/34): Package Salt with Tiamat.
 - The upcoming SEP, Create a Community Advisory Board, will be available for review and discussion this week.
 - The Research & Development streams are on hold for a few weeks. I'll let you know when they return.
 
