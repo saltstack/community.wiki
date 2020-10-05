@@ -17,7 +17,7 @@
 - Documentation Jam: October 7 9:00amMT/3:00pm UTC until 5:00pm MT/11::pm UTC. For details and to RSVP, visit the [Salt Community Website](https://www.saltstack.com/salt-community-documentation-jam/)
 
 ## Working Groups (More info is available at https://github.com/saltstack/community)
-SSH: Thursday at 9:00am MT/3:00pm UTC. Join us at https://zoom.us/j/252622363.
+- SSH: Thursday at 9:00am MT/3:00pm UTC. Join us at https://zoom.us/j/252622363.
 
 # Week of 2020-09-28
 
