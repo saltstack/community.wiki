@@ -1,3 +1,24 @@
+# Week of 2020-10-05
+
+## Releases, SEPs, and Updates
+- Magnesium is in code freeze.
+- [SEP 25](https://github.com/saltstack/salt-enhancement-proposals/pull/33): Add runtime registers to Salt.
+- [SEP 26](https://github.com/saltstack/salt-enhancement-proposals/pull/34): Package Salt with Tiamat.
+- [SEP 27](https://github.com/saltstack/salt-enhancement-proposals/pull/36): Create a community advisory board
+
+## Core Team Focus
+- Development: Tiamat testing, bug fixes, preparing for the Magnesium RC.
+- Community: SEP reviews and management, docs jam.
+
+## Events
+- Twitch Triage Stream: Tuesday at 12:00pm MT/6:00pm UTC with Open Team members.
+- Documentation Jam: October 7 9:00amMT/3:00pm UTC until 5:00pm MT/11::pm UTC. For details and to RSVP, visit the Salt Community Website.
+- Community Open Hour: Thursday at 11:00am MT/5:00pm UTC on via Zoom and Twitch with SaltStack Community Manager Cassandra Faris. Please submit topic suggestions via Slack, IRC, or the Topic Suggestion Form before Tuesday afternoon.
+- Documentation Jam: October 7 9:00amMT/3:00pm UTC until 5:00pm MT/11::pm UTC. For details and to RSVP, visit the [Salt Community Website](https://www.saltstack.com/salt-community-documentation-jam/)
+
+## Working Groups (More info is available at https://github.com/saltstack/community)
+SSH: Thursday at 9:00am MT/3:00pm UTC. Join us at https://zoom.us/j/252622363.
+
 # Week of 2020-09-28
 
 ## Releases, SEPs, and Updates
