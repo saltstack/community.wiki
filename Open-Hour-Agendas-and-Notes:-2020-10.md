@@ -26,7 +26,8 @@ SaltStack Founder/CTO, Tom Hatch and SaltStack SVP of Engineering, Moe Anderson
 
 _Thank you to SaltStack Senior Software Engineer for creating these notes in realtime_
 
-- Opening remarks and background
+Opening remarks and background
+
      - Cassandra: I've compiled a list our community's frequently asked questions and common topics of conversation. We'll start by addressing the questions and topics from that list.
      - Moe: this is a journey - not an end
      - Tom: SaltStack has come up for acquisition multiple times. He's only been willing to consider acquisition if he felt confident that salt open would be maintained. VMWare has made significant comments & commitments about maintaining and improving open source support
@@ -82,6 +83,6 @@ Questions and Answers
      - Moe: We've been improving a lot of the test suites - reduced time (9+h to <3h), working more for reducitons
       - Moe: We've also been working on more process automation, and other improvements - folks on the core team, community members like Max, Mike, Kirill, Erik...
 
-Closing remarks
+Closing Remarks
 
       - Tom: This has been a big week for us. In 2011 I made a commitment that I stand by Open Source. I firmly believe that VMWare will continue to support Salt.
