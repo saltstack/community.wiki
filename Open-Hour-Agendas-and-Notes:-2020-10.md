@@ -22,7 +22,7 @@ Community Manager Cassandra Faris
 #36 SEP 27: Create Community Advisory Board. This is the initial SEP about creating a Community Advisory Board.
 
 ## VMWare's acquisition of SaltStack
-SaltStack Founder/CTO, Tom Hatch and SaltStack SVP of Engineering, Moe Anderson
+SaltStack Founder/CTO, Tom Hatch and SaltStack SVP of Engineering, Moe Anderson<br/>_Discussion begins at 5:42 on the video_
 
 _Thank you to SaltStack Senior Software Engineer for creating these notes in realtime_
 
