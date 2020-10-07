@@ -78,7 +78,7 @@ Questions and Answers
       - Alex: Not only available, but we are still executing on our existing roadmap
       - Moe: No changes to SecOps (maybe asked relative to VMWare Carbon Black)
 - Q: Process improvements?
-     - Moe: We've been improving a lot of the test suites - reduced time (9+h to <3h), working more for reducitons
+     - Moe: We've been improving a lot of the test suites - reduced time (9+h to <3h), working more for reductions.
       - Moe: We've also been working on more process automation, and other improvements - folks on the core team, community members like Max, Mike, Kirill, Erik...
 
 Closing Remarks
