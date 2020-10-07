@@ -36,6 +36,7 @@ _Thank you to SaltStack Senior Software Engineer for creating these notes in rea
      - Moe: echoes Tom's sentiment than there is strong and evident commitments from VMWare to Open Source. They've brought in a lot of champions for Open Source
 
 Questions and Answers
+
 - Q: What changes will impact contributors?
      - Moe: we are gaining a great partner in VMWare on this journey
      - Tom: No intention to make any changes around community contributors - GitHub, PRs, issues, SEP process
@@ -82,4 +83,5 @@ Questions and Answers
       - Moe: We've also been working on more process automation, and other improvements - folks on the core team, community members like Max, Mike, Kirill, Erik...
 
 Closing remarks
+
       - Tom: This has been a big week for us. In 2011 I made a commitment that I stand by Open Source. I firmly believe that VMWare will continue to support Salt.
