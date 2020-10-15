@@ -1,5 +1,49 @@
 _Open Hour meeting videos are available on [YouTube](https://www.youtube.com/playlist?list=PL9svBjLDUl_-XfmQSCgE_uislHD_rRKfu). Starting with the August 20, 2020 video, there are timestamps to mark where each topic discussion begins._
 
+# 2020-10-15
+## Agenda
+- SaltConf 20 Virtual Event
+- Community Champion Nominations 
+- Release Candidate (RC) for Magnesium 
+- GA Release next Wed 2020-10-21 
+- Point Release in Nov
+- SEPs  
+
+## Meeting Notes
+- SaltConf 20 Virtual Event 
+   - Thursday 2020-10-29 
+   - To register and see details: [saltconf.com](https://https://saltconf.com/)
+   - Focused on the Community specifically
+   - Individual Networking, virtual booths
+   - [Nominate Community Champion](https://forms.gle/D7XFSKbrRsf96sDR9)
+   - Top Contributor will also be announced
+- Release Candidate (RC) for Magnesium 
+   - available for testing
+      - The tag: https://github.com/saltstack/salt/tree/v3002rc1
+      - The PyPi Source: https://pypi.org/project/salt/3002rc1/
+      - The RC packages can be found here: https://repo.saltstack.com/salt_rc/
+      - Installation instructions: https://docs.saltstack.com/en/master/topics/releases/releasecandidate.html
+   - RHEL 7 RC packages posted today
+   - Question: Tiamat packages available in the RC? _Answer_ No because it is still in beta, but we will have them available next week for the GA release
+- GA Release next Wed 2020-10-21 Noon US MT
+- Point Release in Nov
+- SEPs
+   - Reviewed open SEP titles [here](https://github.com/saltstack/salt-enhancement-proposals/pulls)
+   - Process needs iteration such as assigning each SEP a champion or a lead to help see them through to completion, this can be more than the Core Team, Community Members welcome!
+   - We are attempting to have all the communication within the SEPs, but of course we want to bring them up in the Open Hour meetings because this is a place to ask questions, have discussions, so looking to keep this agenda item each week.
+   - Greeting Bot was added to the SEP repo
+      - Need to continue to iterate on that message and other automation (in general)
+   - [Community Advisory Board](https://github.com/saltstack/salt-enhancement-proposals/pull/36) is very exciting and needs shepherding, looking forward to this and making this real
+      - Sage's task to follow up on the comments that need to be addressed and find an assignee to champion this SEP
+   - During this transition Janae Andrus and Sage Robins are you main contacts, please reach out to us!
+      - janae@saltstack.com and sage@saltstack.com and both of us are in the Community Slack, Sage is on keybase and element as sagetherage
+   - Planning coming up for Aluminium: not set date yet, but will communicate once known (Sage)
+   - Magnesium Community Retrospective
+      - Date is TBD will be during the Open Hour time slot, will be scheduled soon and communicated  
+- SEP 26: Package Salt with Tiamat discussion (these notes are still in a draft state - more to come!)
+      - Specifically [Comment #34](https://github.com/saltstack/salt-enhancement-proposals/pull/34#issuecomment-690371564)
+      - _Conversation during the meeting_ 2 different items: a)extending salt to load more modules into a salt environment to pick it up - recently available in v7.3; and b) pip install into the system - not yet addressed ([Comment #34](https://github.com/saltstack/salt-enhancement-proposals/pull/34#issuecomment-690371564)) need to fix on the salt side, default to the python environment on the system and will be addressed for the Magnesium release
+
 # 2020-10-08
 - Salt news, updates, and SaltConf 20 Virtual
 - Docs Jam recap
