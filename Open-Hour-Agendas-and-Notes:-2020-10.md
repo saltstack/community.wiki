@@ -1,5 +1,10 @@
 _Open Hour meeting videos are available on [YouTube](https://www.youtube.com/playlist?list=PL9svBjLDUl_-XfmQSCgE_uislHD_rRKfu). Starting with the August 20, 2020 video, there are timestamps to mark where each topic discussion begins._
 
+# 2020-10-22 Agenda
+- Salt news, updates, and SaltConf 20 Virtual
+- Existing SEPs
+- Open community discussion & questions
+
 # 2020-10-15 DRAFT
 ## Agenda
 - SaltConf 20 Virtual Event
