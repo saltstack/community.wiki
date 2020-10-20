@@ -4,13 +4,18 @@
 - SEP 25: Add runtime registers to Salt
 - SEP 26: Package Salt with Tiamat
 - SEP 27: Create a community advisory board
+
+_see all open SEPs [here](https://github.com/saltstack/salt-enhancement-proposals/pulls)_
+
 ## Core Team Focus
 - Development: Triage, PR reviews, working on tiamat for Salt, and release tasks
 - Community: SEP reviews and management, event video administration
+
 ## Events
 -Twitch Testing Stream: Tuesday at 1:00pm MT/7:00pm UTC and Thursday at 11:00am MT/5:00pm UTC.
 -Triage Stream: Tuesday at 12:00pm MT/6:00pm UTC.
--Community Open Hour: Thursday at 11:00am MT/5:00pm UTC on Zoom and Twitch. Please submit topic suggestions via Slack, IRC, or the Topic Suggestion Form
+-Community Open Hour: Thursday at 11:00am MT/5:00pm UTC on Zoom and Twitch. Please submit topic suggestions via Slack, IRC, or the [Topic Suggestion Form] (https://docs.google.com/forms/d/1rA5C3fRmOAelNng0jcsPcs6TUeoCJRh-rng-NtDY_eM/prefill)
+
 ## Working Groups (More info is available at https://github.com/saltstack/community)
 - Windows and Mac meet Tuesday
 
@@ -31,7 +36,7 @@
 ## Events
 - Twitch Testing Stream: Tuesday at 1:00pm MT/7:00pm UTC and Thursday at 11:00am MT/5:00pm UTC.
 - Twitch Triage Stream: Tuesday at 12:00pm MT/6:00pm UTC.
-- Community Open Hour: Thursday at 11:00am MT/5:00pm UTC on Zoom and Twitch. Please submit topic suggestions via Slack, IRC, or the Topic Suggestion Form before Tuesday afternoon.
+- Community Open Hour: Thursday at 11:00am MT/5:00pm UTC on Zoom and Twitch. Please submit topic suggestions via Slack, IRC, or the [Topic Suggestion Form] (https://docs.google.com/forms/d/1rA5C3fRmOAelNng0jcsPcs6TUeoCJRh-rng-NtDY_eM/prefill) before Tuesday afternoon.
 
 ## Working Groups (More info is available at https://github.com/saltstack/community)
 - Cloud: Today at 4:00pm MT/10:00pm UTC. Join us at https://saltstack.zoom.us/j/95461070478.
