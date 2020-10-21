@@ -49,6 +49,7 @@ _Open Hour meeting videos are available on [YouTube](https://www.youtube.com/pla
       - Merged as of 2020-OCT-21:
       - GitLab saltstack/pop/taimat-pip MR#4 [Tiamat-pip now keeps a record of packages](https://gitlab.com/saltstack/pop/tiamat-pip/-/merge_requests/4)
       - GitLab saltstack/open/salt-pkg MR#50 [Bump tiamat-pip requirement to 1.1.0](https://gitlab.com/saltstack/open/salt-pkg/-/merge_requests/50)
+- [README](https://gitlab.com/saltstack/open/salt-pkg/-/blob/master/README.md) for beta tiamat packages of Salt
 
 ### More General Notes mentioned throughout the meeting
 - During this transition Janae Andrus and Sage Robins are you main contacts, please reach out to us!
