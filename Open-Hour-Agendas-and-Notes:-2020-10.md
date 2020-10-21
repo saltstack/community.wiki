@@ -45,7 +45,7 @@ _Open Hour meeting videos are available on [YouTube](https://www.youtube.com/pla
 - Specifically [Comment #34](https://github.com/saltstack/salt-enhancement-proposals/pull/34#issuecomment-690371564)
 - _Conversation during the meeting_ 2 different items or things here
    - extending salt to load more modules into a salt environment to pick it up - recently available in v7.3
-   - pip install into the system - not yet addressed as of these notes ([Comment #34](https://github.com/saltstack/salt-enhancement-proposals/pull/34#issuecomment-690371564)) need to fix on the salt side, default to the python environment on the system and will be addressed for the Magnesium release
+   - pip install into the system - not yet addressed as of these notes ([Comment #34](https://github.com/saltstack/salt-enhancement-proposals/pull/34#issuecomment-690371564)) need to fix on the salt side, default to the python environment on the system and will be addressed for the Magnesium release or the following point release (correction, at the time of the original notes the Core team attempted to correct for the Mg release, and more work will continue for the Mg point release in November)
       - Merged as of 2020-OCT-21:
       - GitLab saltstack/pop/taimat-pip MR#4 [Tiamat-pip now keeps a record of packages](https://gitlab.com/saltstack/pop/tiamat-pip/-/merge_requests/4)
       - GitLab saltstack/open/salt-pkg MR#50 [Bump tiamat-pip requirement to 1.1.0](https://gitlab.com/saltstack/open/salt-pkg/-/merge_requests/50)
