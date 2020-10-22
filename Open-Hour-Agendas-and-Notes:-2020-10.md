@@ -1,9 +1,167 @@
 _Open Hour meeting videos are available on [YouTube](https://www.youtube.com/playlist?list=PL9svBjLDUl_-XfmQSCgE_uislHD_rRKfu). Starting with the August 20, 2020 video, there are timestamps to mark where each topic discussion begins._
-
-# 2020-10-22 Agenda
-- Salt news, updates, and SaltConf 20 Virtual
+# Agenda
+_Links to YouTube will be here once Sage can get into the Branded Account_
+- General updates a.k.a housekeeping
+- Docs Clinic today
+- SaltConf 20 Virtual
 - Existing SEPs
-- Open community discussion & questions
+- Discussion and Q&A
+
+# 2020-10-22 Open Hour Notes
+
+## Salt news, updates, and SaltConf 20 Virtual
+
+Magnesium release 3002 is live!
+- [Salt 3002 Release Notes](https://docs.saltstack.com/en/latest/topics/releases/3002.html)
+- [Blog Article by Salt Tips: What's New in Salt 3002 Magnesium](https://salt.tips/whats-new-in-salt-magnesium/)
+- https://repo.saltstack.com
+- Point release incoming in mid-November
+
+### SaltStack is giving more access in GitHub: Outside Contributors
+
+- Changing Members to Outside Contributors
+- Private repos save your forks
+- ~2 weeks after 2020-NOV-05
+- Questions: Contact Sage Robins sage@saltstack.com on Community Slack/keybase/element sagetherage
+
+## The Documentation Group, and Docs Clinics
+
+- Docs clinic later today: **Git for the True Beginner**, held by Alyssa Rock
+  - Will be streaming on [SaltStackInc Twitch](https://www.twitch.tv/saltstackinc)
+- Weekly docs working group rotates with Docs Clinic
+- SaltConf20 on Thursday means that there is no Documentation Working Group or Docs Clinic!
+- Checkout the [SaltStack Documentation playlist on YouTube](https://www.youtube.com/watch?v=-zVgjhsFv1U&list=PL9svBjLDUl_9uKyNTiBHjO6HDmquR83Ja)
+
+## SaltConf20
+
+SaltConf20 Virtually Everywhere will be the 7th annual SaltStack user conference. This event will be accessible globally on our virtual platform on October 29, 2020 from 9am to 6pm U.S. Mountain Time.
+- Fully virtual, attendance is free
+- [Register for SaltConf20 here!](https://hopin.to/events/saltconf20)
+- [Checkout the SaltConf20 Agenda here!](https://saltconf.com/saltconf20-virtual/saltconf20-agenda/)
+- We'll be having some special guests from VMware, and also an appearance from one of the co-creators of Kubernetes: Joe Beda!
+- Thomas Hatch will be giving several presentations during this multi-track conference
+- All presentations will be recorded, and will be available for view after the conference
+
+Don't forget, anyone can also [access content from SaltConf19, too!](https://www.saltstack.com/saltconf19/watch/)
+
+## Existing SEPs
+
+[All PRs in the SEPs repo](https://github.com/saltstack/salt-enhancement-proposals/) represent open discussions on **Salt Enhancement Proposals**.
+
+## Open community discussion & questions
+
+The rest of the open hour was dedicated to Q&A.
+
+### Windows issue: Getting no response from minions
+
+When creating a series of calls against Windows systems, and converting commands over into execution modules, there seems to be a problem with using the `file` execution module calls.
+
+file.copy seems to work, but file.get_hash seems to either never respond or not work.
+
+Adding `-t 30` to the salt command can increase the Windows timeout, but also the salt minion configuration has an option for extending timeout of a minion by default.
+
+Working with `salt-api` and timeouts: 
+
+#### Timeout customization
+
+Often, Windows salt minions need an extended timeout added to their calls in order to properly retrieve the results from a salt-minion.
+
+```
+# Run pkg.refresh_db against Windows salt minions,
+#  but increase the timeout in order to see the response
+salt -v -G 'os:Windows' pkg.refresh_db -t 100
+```
+
+When using the `salt-api`, using `timeout` in an example (as seen in the [rest_cherrpy / salt-api docs](https://docs.saltstack.com/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html#timeouts)):
+
+```json
+{
+	"client": "local",
+	"tgt": "*",
+	"fun": "test.sleep",
+	"kwarg": {"length": 30},
+	"timeout": 60
+}
+```
+
+This can also be set within the `master` configuration, which will increase the default timeout value for calls made against *all* minions. Minions will still immediately send their responses as usual, but additional minion responses that previously may have never returned (due to too short a timeout) will have more time to respond.
+
+```yaml
+# Set the default timeout for the salt command and api (in seconds)
+# Default: 5
+timeout: 30
+```
+
+For more help:
+- [Troubleshooting the Salt Master - Commands time out or do not return output](https://docs.saltstack.com/en/latest/topics/troubleshooting/master.html#commands-time-out-or-do-not-return-output)
+- [Master configuration docs: `timeout`](https://docs.saltstack.com/en/latest/ref/configuration/master.html#timeout)
+
+### Where should people open issues related to salt packages?
+
+Current guidance is to open issues within the main `salt` repository, and triage will take care of whether issues need to also be moved or opened elsewhere, such as in `salt-pkg`. This includes issues experienced as a result of trying out the new, beta tiamat-builds of `salt`:
+
+- [`salt-pkg` repo](https://gitlab.com/saltstack/open/salt-pkg), which contains directions on installing/testing Tiamat builds
+
+### Wow, there are a ton of PRs and issues open on GitHub! What's up with that?
+
+Salt is a very large community, and with it comes a large amount of contributions in the form of PRs and in the form of issues/tickets.
+
+We have been using code jams to bring down the PR count, with many of the PRs being related to ports from other branches (mostly `develop`). We are looking at having another code jam and docs jam during the next release cycle.
+
+Many PRs do not have tests, or are failing existing tests (related to pre-commit other existing tests in the test suite). All contributions and help are welcome!
+
+Salt's test suite guidance:
+- [Tutorial: Writing Tests for Salt](https://docs.saltstack.com/en/master/topics/tutorials/writing_tests.html)
+- [Salt Docs: The Salt Test Suite](https://docs.saltstack.com/en/master/topics/development/tests/index.html#salt-test-suite)
+
+Also a good read: [SaltStack Blog: PyTest - A Journey of Three Years](https://www.saltstack.com/blog/pytest-a-journey-of-three-years/)
+
+### Working groups, community calendar, and general community
+
+Checkout the [SaltStack community Google calendar](https://calendar.google.com/calendar/u/0/r?cid=c2FsdHN0YWNrLmNvbV9tZDczYzN1ZmNzMmVxYnNtbW5pa2U0ZW04MEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t) for upcoming events and streams.
+
+
+Do you want to get more involved in `salt` and the SaltStack community? Get involved:
+- [SaltStack Working Groups project on GitHub](https://github.com/saltstack/community)
+- [SaltStack Community Wiki](https://github.com/saltstack/community/wiki)
+- [Salt’s Contributor Guide](https://docs.saltstack.com/en/latest/topics/development/contributing.html)
+- [Join our Community Slack](https://saltstackcommunity.herokuapp.com/)
+- [IRC on Freenode](https://webchat.freenode.net/#salt)
+- [SaltStack YouTube channel](https://www.youtube.com/user/SaltStack)
+- [SaltStackInc Twitch channel](https://www.twitch.tv/saltstackinc)
+
+### Archive extracting execution and state module
+
+What should someone use to replace an existing state? For example, if wanting to replace functions within the [salt.states.archive](https://docs.saltstack.com/en/latest/ref/states/all/salt.states.archive.html) module?
+
+The best way to go about it is to submit a PR:
+- Add the new state module functionality
+- Add into the docs and docstrings about deprecation: [Docs: Deprecating Code Guidance](https://docs.saltstack.com/en/latest/topics/development/deprecations.html)
+
+#### Follow-up question: What about idem tools, and new state/execution modules?
+
+The current plan is that POP projects are made for brand-new modules and functionality, with salt being able to make calls to idem projects if wanting to extend salt to support them.
+
+Current modules already existing within `salt` aren't going to be extracted/replaced unless several preliminary steps and decisions are made, as we do not want to break existing Salt states. The decisions around this have yet to be made.
+
+If wanting to use `salt-cloud`, though, it is highly suggested that people make use of `idem-cloud` packages instead due to active development:
+- [Awesome POP: `idem-cloud` links](https://gitlab.com/saltstack/pop/pop-awesome#idem-cloud)
+
+### POP projects
+
+Outside of `salt`, SaltStack also open-sourced a new way of creating Python-packages via Plugin Oriented Programming (POP). New execution modules and states that currently don't exist within the `salt` project may find a better home as newly created `idem` projects.
+
+POP links:
+- [Repositories under SaltStack on GitLab](https://gitlab.com/saltstack/pop)
+- [POP Book: Intro to Plugin Oriented Programming](https://pop-book.readthedocs.io/en/latest/)
+- [POP Documentation](https://pop.readthedocs.io/en/latest/)
+- [POP Awesome: A List of POP-related Links](https://gitlab.com/saltstack/pop/pop-awesome)
+
+### Tiamat and Salt SEP
+
+Because Tiamat packages its own version of isolated Python and pip, it means that the functionality around pip packages install calls from Salt will have changed default behavior. An execution or state module call to install Python packages from pip would need to specify the system-level Python/pip if it wants to install packages that become available to system-level/third-party Python tools and applications outside of salt.
+
+Pedro will be responding to questions, comments, and concerns around this in the SEP on Tiamat packaging for Salt.
 
 # 2020-10-15 DRAFT
 ## Agenda
