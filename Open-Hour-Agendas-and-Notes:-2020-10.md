@@ -1,5 +1,7 @@
 _Open Hour meeting videos are available on [YouTube](https://www.youtube.com/playlist?list=PL9svBjLDUl_-XfmQSCgE_uislHD_rRKfu). Starting with the August 20, 2020 video, there are timestamps to mark where each topic discussion begins._
-# Agenda
+
+# 2020-10-22 Open Hour Agenda
+
 _Links to YouTube will be here once Sage can get into the Account_
 [PDF of Slide Deck](https://github.com/saltstack/community/blob/master/doc/Open%20Hour%202020-OCT-22.pdf)
 - General updates a.k.a housekeeping
@@ -8,7 +10,7 @@ _Links to YouTube will be here once Sage can get into the Account_
 - Existing SEPs
 - Discussion and Q&A
 
-# 2020-10-22 Open Hour Notes
+# Notes
 
 ## Salt news, updates, and SaltConf 20 Virtual
 
