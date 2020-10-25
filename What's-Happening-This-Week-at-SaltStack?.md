@@ -1,3 +1,39 @@
+# Week of 2020-10-26
+
+## Releases, SEPs, and General Updates
+- Code freeze is still in effect until the Magnesium point release current target date Wednesday, 2020-NOV-11
+- Community Retrospective will be scheduled during the Open Hour Thursday, 2020-NOV-19, form to submit topics on what went well, what did not, what to improve will be circulated soon
+- [Open SEPs](https://github.com/saltstack/salt-enhancement-proposals/pulls)
+
+## Core Team Focus
+- Magnesium point release issues
+- Triage new issues
+- PR reviews
+- [SaltConf20](saltconf.com)
+
+## Events
+### Tuesday, OCT-27
+- Salt Formulas Working Group [Zoom ID](https://saltstack.zoom.us/j/623746344) 9-10 AM MT | 3-4 PM UTC
+- Triage Tuesday with the Core Team [Zoom ID](https://saltstack.zoom.us/j/98125677578) 10:30-11:30 AM MT | 4:30-5:30 PM UTC
+- Twitch Testing Stream (1-2 PM MT | 7-8 PM UTC
+
+### Thursday, OCT-29
+- SaltConf20 Virtual Event [saltconf.com](saltconf.com)
+- [SaltConf Agenda](https://saltconf.com/saltconf20-virtual/saltconf20-agenda/)
+- Community Champion announced, you can still nominate [here](https://forms.gle/D7XFSKbrRsf96sDR9)
+- Salt Troubleshooting Contest [request your spot here](https://docs.google.com/forms/d/e/1FAIpQLSdeehIClf17liqvznkBVOPpUUGs3ngwtzXxmIsd0A3nc5F8eg/viewform) closes Tue, OCT-27 at midnight US MT
+- Plus Beginner Labs and a Demo Jam!
+- Many speakers such as SaltStack's
+  - Tom Hatch, Alex Peay, Marc Chenn
+- And from VMware
+  - Dirk Hohndel, VP & Chief Open Source Officer
+  - Purnima Padmanabhan, VP of Automation
+  - Joe Beda, Principal Engineer
+- And many of our amazing Community Members such as Nicholas Hughes, Elias Probst, Mircea Ulinic, Randy Thompson and more
+
+
+_no Community Open Hour will be held this week, join us instead at [saltconf.com](saltconf.com)_
+
 # Week of 2020-10-19
 ## Releases, SEPs, and Updates
 - Magnesium is in code freeze and release is set for Wednesday, October 21st
@@ -12,9 +48,9 @@ _see all open SEPs [here](https://github.com/saltstack/salt-enhancement-proposal
 - Community: SEP reviews and management, event video administration
 
 ## Events
--Twitch Testing Stream: Tuesday at 1:00pm MT/7:00pm UTC and Thursday at 11:00am MT/5:00pm UTC.
--Triage Stream: Tuesday at 12:00pm MT/6:00pm UTC.
--Community Open Hour: Thursday at 11:00am MT/5:00pm UTC on Zoom and Twitch. Please submit topic suggestions via Slack, IRC, or the [Topic Suggestion Form] (https://docs.google.com/forms/d/1rA5C3fRmOAelNng0jcsPcs6TUeoCJRh-rng-NtDY_eM/prefill)
+- Twitch Testing Stream: Tuesday at 1:00pm MT/7:00pm UTC and Thursday at 11:00am MT/5:00pm UTC.
+- Triage Stream: Tuesday at 12:00pm MT/6:00pm UTC.
+- Community Open Hour: Thursday at 11:00am MT/5:00pm UTC on Zoom and Twitch. Please submit topic suggestions via Slack, IRC, or the [Topic Suggestion Form] (https://docs.google.com/forms/d/1rA5C3fRmOAelNng0jcsPcs6TUeoCJRh-rng-NtDY_eM/prefill)
 
 ## Working Groups (More info is available at https://github.com/saltstack/community)
 - Windows and Mac meet Tuesday
