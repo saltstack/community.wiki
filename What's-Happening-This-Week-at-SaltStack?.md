@@ -1,3 +1,27 @@
+# Week of 2020-NOV-02
+
+## Releases, SEPs, and General Updates
+- CVE Release 10 AM MST and 5 PM UTC Please see our [Security RSS Feed](https://www.saltstack.com/security-announcements/)
+- The Magnesium point release was targeted Wednesday, 2020-NOV-11; however, due to the extent of the issues found, we are moving the date to **Wednesday, 2020-NOV-18** this also means code freeze is in effect until then
+- Community Retrospective will be scheduled during the Open Hour Thursday, 2020-NOV-19, form to submit topics on what went well, what did not, what to improve will be circulated by the end of this week
+- [Open SEPs](https://github.com/saltstack/salt-enhancement-proposals/pulls) more details on these will be coming in the next few weeks
+
+## Core Team Focus
+- CVE Release
+- Magnesium point release issues
+- Triage new issues
+- PR reviews
+
+## Events
+### Tuesday NOV-03
+- [Triage Tuesday](https://calendar.google.com/event?action=TEMPLATE&tmeid=N2UzcGxoZTBpbDJ1ZmVoMWRoZ3E1NjJncWhfMjAyMDExMDNUMTczMDAwWiBzYWx0c3RhY2suY29tX21kNzNjM3VmY3MyZXFic21tbmlrZTRlbTgwQGc&tmsrc=saltstack.com_md73c3ufcs2eqbsmmnike4em80%40group.calendar.google.com) 10:30-11:30 AM MST and 5:30 - 6:30 PM UTC
+- [Twitch Tuesday streaming Test Clinic](https://calendar.google.com/event?action=TEMPLATE&tmeid=aGRibnExOG1mNnVvcWoxc2VrcWZqanRwMmxfMjAyMDExMDNUMjAwMDAwWiBzYWx0c3RhY2suY29tX21kNzNjM3VmY3MyZXFic21tbmlrZTRlbTgwQGc&tmsrc=saltstack.com_md73c3ufcs2eqbsmmnike4em80%40group.calendar.google.com&scp=ALL) 1 - 3 PM MST and 8 - 10 PM UTC
+
+### Thursday NOV-05
+- [Twitch Thursday streaming Test Clinic](https://calendar.google.com/event?action=TEMPLATE&tmeid=MjNuMG4xbGtldjlqZ3ZqOW9ia25zaHRrZXBfMjAyMDExMDVUMTYwMDAwWiBzYWx0c3RhY2suY29tX21kNzNjM3VmY3MyZXFic21tbmlrZTRlbTgwQGc&tmsrc=saltstack.com_md73c3ufcs2eqbsmmnike4em80%40group.calendar.google.com&scp=ALL) 9 - 11 AM MST and 4 - 6 PM UTC
+- Salt Community Open Hour via [Zoom and streaming on Twitch](https://calendar.google.com/event?action=TEMPLATE&tmeid=MTdoOTY3Yzc0cTN1NDU5cDU1YTVscjNwaHZfMjAyMDExMDVUMTgwMDAwWiBzYWx0c3RhY2suY29tX21kNzNjM3VmY3MyZXFic21tbmlrZTRlbTgwQGc&tmsrc=saltstack.com_md73c3ufcs2eqbsmmnike4em80%40group.calendar.google.com&scp=ALL) 11 - 12 PM MST and 6 - 7 PM UTC
+- [Docs Clinic](https://calendar.google.com/event?action=TEMPLATE&tmeid=MzRrNHZ1cm1hdWhpMDN1Y2Z2YXAwNTV0N2RfMjAyMDExMDVUMjEwMDAwWiBzYWx0c3RhY2suY29tX21kNzNjM3VmY3MyZXFic21tbmlrZTRlbTgwQGc&tmsrc=saltstack.com_md73c3ufcs2eqbsmmnike4em80%40group.calendar.google.com&scp=ALL) 1 - 2 PM MST and 8 - 9 PM UTC
+
 # Week of 2020-10-26
 
 ## Releases, SEPs, and General Updates
