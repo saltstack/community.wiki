@@ -2,7 +2,7 @@ _Open Hour meeting videos are available on [YouTube](https://www.youtube.com/pla
 
 # 2020-10-22 Open Hour Agenda
 
-_Links to YouTube will be here once Sage can get into the Account_
+[YouTube Video](https://youtu.be/eC_DjTyd2Do)
 [PDF of Slide Deck](https://github.com/saltstack/community/blob/master/doc/Open%20Hour%202020-OCT-22.pdf)
 - General updates a.k.a housekeeping
 - Docs Clinic today
