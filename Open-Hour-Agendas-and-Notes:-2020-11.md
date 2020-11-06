@@ -8,6 +8,7 @@ _Open Hour meeting videos are available on [YouTube](https://www.youtube.com/pla
 - Existing SEPs
 - Discussion and Q&A
 - [YouTube Video for Today](https://youtu.be/EoOTdskiK6c)
+- [Slides](https://github.com/saltstack/community/blob/master/doc/Open%20Hour%202020-NOV-05%20.pdf)
 
 # Notes
 
@@ -37,7 +38,8 @@ Please reach out to Janae on the Salt Community Slack, or via email: ???
   - [CVE-2020-17490](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2020-17490)
   - [CVE-2020-25592](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2020-25592)
   - Where to find the patches
-    - **NOTE:** The best path is to simply update the agent via repo.saltstack.com. Applying manual patches is for very rare use cases, and should only be used if unavailable.
+    - **NOTE:** The best path is to simply update the agent via [repo.saltstack.com](https://repo.saltstack.com). Applying manual patches is for very rare use cases, and should only be used if unavailable. 
+[GitLab Salt Patches](https://gitlab.com/saltstack/open/salt-patches)
 
 #### CVE-release Feedback
 
@@ -68,7 +70,7 @@ project.
 SEP for an Advisory Board for Salt: [SEP 27: Create Community Advisory Board](https://github.com/saltstack/salt-enhancement-proposals/pull/36)
 
 If people are interested in starting a new group like a Security Working Group, which could also collab with a Testing Working Group? Would you like to join a working group
-that is working on these sort of problems? Please reach out to ???
+that is working on these sort of problems? Please reach out to sage@saltstack.com
 
 Checkout the [SaltStack community Google calendar](https://calendar.google.com/calendar/u/0/r?cid=c2FsdHN0YWNrLmNvbV9tZDczYzN1ZmNzMmVxYnNtbW5pa2U0ZW04MEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t) for upcoming events and streams.
 
