@@ -1,3 +1,31 @@
+# Week of 2020-NOV-09
+
+## Releases, SEPs, and General Updates
+- 3002.2 Release **Wednesday, 2020-NOV-18** code freeze is in effect until this release
+- Community Retrospective scheduled during the Open Hour Thursday, 2020-NOV-19, [Google form](https://forms.gle/NXoUjaHi5ywg7e3e7) 
+- [Open SEPs](https://github.com/saltstack/salt-enhancement-proposals/pulls)
+- SaltConf20 Videos
+
+## Core Team Focus
+- 3002.2 Release issues
+- Mandatory training Monday and Tuesday then on to Aluminium planning
+- Triage new issues
+- PR reviews
+
+## Events
+### Monday NOV-09
+- [Salt Cloud Working Group](https://calendar.google.com/event?action=TEMPLATE&tmeid=Mmd0aDc4YTVyNW8ybnB0MTVvM3BxZXU4MW5fMjAyMDExMDlUMjMwMDAwWiBzYWx0c3RhY2suY29tX21kNzNjM3VmY3MyZXFic21tbmlrZTRlbTgwQGc&tmsrc=saltstack.com_md73c3ufcs2eqbsmmnike4em80%40group.calendar.google.com&scp=ALL) 5 PM MST and Midnight UTC
+
+### Tuesday NOV-10
+- [Salt Formulas Working Group](https://calendar.google.com/event?action=TEMPLATE&tmeid=NDRwNHZmZzBsc3FtYzRwdTVucXU0MjBudjRfMjAyMDExMTBUMTYwMDAwWiBzYWx0c3RhY2suY29tX21kNzNjM3VmY3MyZXFic21tbmlrZTRlbTgwQGc&tmsrc=saltstack.com_md73c3ufcs2eqbsmmnike4em80%40group.calendar.google.com&scp=ALL) 9 AM MST and 4 PM UTC 
+- CANCELLED ~~Triage Tuesday 10:30 AM MST and 5:30 UTC~~
+- CANCELLED ~~Twitch Tuesday streaming Test Clinic 1 - 3 PM MST and 8 - 10 PM UTC~~
+
+### Thursday NOV-12
+- [Twitch Thursday streaming Test Clinic](https://calendar.google.com/event?action=TEMPLATE&tmeid=MjNuMG4xbGtldjlqZ3ZqOW9ia25zaHRrZXBfMjAyMDExMDVUMTYwMDAwWiBzYWx0c3RhY2suY29tX21kNzNjM3VmY3MyZXFic21tbmlrZTRlbTgwQGc&tmsrc=saltstack.com_md73c3ufcs2eqbsmmnike4em80%40group.calendar.google.com&scp=ALL) 9 - 11 AM MST and 4 - 6 PM UTC
+- Salt Community Open Hour via [Zoom and streaming on Twitch](https://calendar.google.com/event?action=TEMPLATE&tmeid=MTdoOTY3Yzc0cTN1NDU5cDU1YTVscjNwaHZfMjAyMDExMDVUMTgwMDAwWiBzYWx0c3RhY2suY29tX21kNzNjM3VmY3MyZXFic21tbmlrZTRlbTgwQGc&tmsrc=saltstack.com_md73c3ufcs2eqbsmmnike4em80%40group.calendar.google.com&scp=ALL) 11 AM MST and 6 PM UTC
+- [Docs Working Group](https://calendar.google.com/event?action=TEMPLATE&tmeid=dWUya2xjN2NxZWMwazlxYjJlanBlcmJ0OWxfMjAyMDExMTJUMjEwMDAwWiBzYWx0c3RhY2suY29tX21kNzNjM3VmY3MyZXFic21tbmlrZTRlbTgwQGc&tmsrc=saltstack.com_md73c3ufcs2eqbsmmnike4em80%40group.calendar.google.com&scp=ALL) 1 PM MST and 8 PM UTC
+
 # Week of 2020-NOV-02
 
 ## Releases, SEPs, and General Updates
