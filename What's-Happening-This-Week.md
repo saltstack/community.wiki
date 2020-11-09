@@ -14,7 +14,7 @@
 
 ## Events
 ### Monday NOV-09
-- [Salt Cloud Working Group](https://calendar.google.com/event?action=TEMPLATE&tmeid=Mmd0aDc4YTVyNW8ybnB0MTVvM3BxZXU4MW5fMjAyMDExMDlUMjMwMDAwWiBzYWx0c3RhY2suY29tX21kNzNjM3VmY3MyZXFic21tbmlrZTRlbTgwQGc&tmsrc=saltstack.com_md73c3ufcs2eqbsmmnike4em80%40group.calendar.google.com&scp=ALL) 5 PM MST and Midnight UTC
+- [Salt Cloud Working Group](https://calendar.google.com/event?action=TEMPLATE&tmeid=Mmd0aDc4YTVyNW8ybnB0MTVvM3BxZXU4MW5fMjAyMDExMDlUMjMwMDAwWiBzYWx0c3RhY2suY29tX21kNzNjM3VmY3MyZXFic21tbmlrZTRlbTgwQGc&tmsrc=saltstack.com_md73c3ufcs2eqbsmmnike4em80%40group.calendar.google.com&scp=ALL) 4 PM MST and 11 PM UTC
 
 ### Tuesday NOV-10
 - [Salt Formulas Working Group](https://calendar.google.com/event?action=TEMPLATE&tmeid=NDRwNHZmZzBsc3FtYzRwdTVucXU0MjBudjRfMjAyMDExMTBUMTYwMDAwWiBzYWx0c3RhY2suY29tX21kNzNjM3VmY3MyZXFic21tbmlrZTRlbTgwQGc&tmsrc=saltstack.com_md73c3ufcs2eqbsmmnike4em80%40group.calendar.google.com&scp=ALL) 9 AM MST and 4 PM UTC 
