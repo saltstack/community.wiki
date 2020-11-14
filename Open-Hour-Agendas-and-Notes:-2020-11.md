@@ -7,8 +7,9 @@ _Open Hour meeting videos are available on [YouTube](https://www.youtube.com/pla
 - Docs Working Group
 - Existing SEPs
 - Discussion and Q&A
+- [Recording link](https://youtu.be/dWJ8Sqie3Vw)
 
-## Notes
+## Meeting Notes
 
 ### General News
 
@@ -18,7 +19,7 @@ _Open Hour meeting videos are available on [YouTube](https://www.youtube.com/pla
 - There will be a community retrospective after the point release, during the Open Hour on Nov. 19th
   - Please give us some feedback! [Form link](https://forms.gle/RVjvdMwYJvfEHWiXA)
 
-### Working groups, community calendar, and general community 
+### Working groups, community calendar, and general community news and updates
 
 - All Zoom Meeting IDs will change date is TBA
 - Working Group Captains will be informed and any documentation will be updated
