@@ -8,6 +8,7 @@ _Open Hour meeting videos are available on [YouTube](https://www.youtube.com/pla
 - Existing SEPs
 - Discussion and Q&A
 - [Recording link](https://youtu.be/dWJ8Sqie3Vw)
+- [PDF of the slide deck](https://github.com/saltstack/community/blob/master/doc/Open%20Hour%202020-NOV-12.pdf)
 
 ## Meeting Notes
 
