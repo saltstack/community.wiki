@@ -26,6 +26,8 @@ Magnesium Bugfix Release by MST End of Day (EOD) - 3002.2
 - Salt Community Open Hour via [Zoom and streaming on Twitch](https://calendar.google.com/event?action=TEMPLATE&tmeid=MTdoOTY3Yzc0cTN1NDU5cDU1YTVscjNwaHZfMjAyMDExMDVUMTgwMDAwWiBzYWx0c3RhY2suY29tX21kNzNjM3VmY3MyZXFic21tbmlrZTRlbTgwQGc&tmsrc=saltstack.com_md73c3ufcs2eqbsmmnike4em80%40group.calendar.google.com&scp=ALL) 11 AM MST and 6 PM UTC
 - [Docs Working Group](https://calendar.google.com/event?action=TEMPLATE&tmeid=dWUya2xjN2NxZWMwazlxYjJlanBlcmJ0OWxfMjAyMDExMTJUMjEwMDAwWiBzYWx0c3RhY2suY29tX21kNzNjM3VmY3MyZXFic21tbmlrZTRlbTgwQGc&tmsrc=saltstack.com_md73c3ufcs2eqbsmmnike4em80%40group.calendar.google.com&scp=ALL) 1 PM MST and 8 PM UTC
 
+Last week's Open Hour Meeting Notes and links: https://github.com/saltstack/community/wiki/Open-Hour-Agendas-and-Notes:-2020-11
+
 # Week of 2020-NOV-09
 
 ## Releases, SEPs, and General Updates
