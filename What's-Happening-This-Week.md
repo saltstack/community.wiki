@@ -1,3 +1,31 @@
+# Week of 2020-NOV-16
+
+## Releases, SEPs, and General Updates
+- 3002.2 Release **Wednesday, 2020-NOV-18** code freeze is in effect until then
+- Community Retrospective scheduled during the Open Hour Thursday, 2020-NOV-19, [Google form](https://forms.gle/NXoUjaHi5ywg7e3e7) 
+- [Open SEPs](https://github.com/saltstack/salt-enhancement-proposals/pulls)
+
+## Core Team Focus
+- 3002.2 Releasing tasks and testing
+- PyTests fixes and green
+- Triage new issues
+- PR reviews
+
+## Events
+### Tuesday, NOV-17
+- [Salt Windows Working Group](https://calendar.google.com/event?action=TEMPLATE&tmeid=MDlocDNyaGxtZzdoY3NjZDRqM2FyOHNoYThfMjAyMDExMTdUMTYwMDAwWiBzYWx0c3RhY2suY29tX21kNzNjM3VmY3MyZXFic21tbmlrZTRlbTgwQGc&tmsrc=saltstack.com_md73c3ufcs2eqbsmmnike4em80%40group.calendar.google.com&scp=ALL) 9-10 AM MST and 4-5 PM
+- [Triage Tuesday](https://calendar.google.com/event?action=TEMPLATE&tmeid=N2UzcGxoZTBpbDJ1ZmVoMWRoZ3E1NjJncWhfMjAyMDExMDNUMTczMDAwWiBzYWx0c3RhY2suY29tX21kNzNjM3VmY3MyZXFic21tbmlrZTRlbTgwQGc&tmsrc=saltstack.com_md73c3ufcs2eqbsmmnike4em80%40group.calendar.google.com) 10:30-11:30 AM MST and 5:30 - 6:30 PM UTC
+- [Salt MacOS Working Group](https://calendar.google.com/event?action=TEMPLATE&tmeid=MmtsbmQ0NHZyNWoydjA4NmdiczRzcTJqMWJfMjAyMDExMTdUMTgwMDAwWiBzYWx0c3RhY2suY29tX21kNzNjM3VmY3MyZXFic21tbmlrZTRlbTgwQGc&tmsrc=saltstack.com_md73c3ufcs2eqbsmmnike4em80%40group.calendar.google.com&scp=ALL) 11-12 MST and 6-7 UTC
+- [Twitch Tuesday streaming Test Clinic](https://calendar.google.com/event?action=TEMPLATE&tmeid=aGRibnExOG1mNnVvcWoxc2VrcWZqanRwMmxfMjAyMDExMDNUMjAwMDAwWiBzYWx0c3RhY2suY29tX21kNzNjM3VmY3MyZXFic21tbmlrZTRlbTgwQGc&tmsrc=saltstack.com_md73c3ufcs2eqbsmmnike4em80%40group.calendar.google.com&scp=ALL) 1 - 3 PM MST and 8 - 10 PM UTC
+
+### Wednesday, NOV-18
+Magnesium Bugfix Release by MST End of Day (EOD) - 3002.2
+
+### Thursday, NOV-19
+- [Twitch Thursday streaming Test Clinic](https://calendar.google.com/event?action=TEMPLATE&tmeid=MjNuMG4xbGtldjlqZ3ZqOW9ia25zaHRrZXBfMjAyMDExMDVUMTYwMDAwWiBzYWx0c3RhY2suY29tX21kNzNjM3VmY3MyZXFic21tbmlrZTRlbTgwQGc&tmsrc=saltstack.com_md73c3ufcs2eqbsmmnike4em80%40group.calendar.google.com&scp=ALL) 9 - 11 AM MST and 4 - 6 PM UTC
+- Salt Community Open Hour via [Zoom and streaming on Twitch](https://calendar.google.com/event?action=TEMPLATE&tmeid=MTdoOTY3Yzc0cTN1NDU5cDU1YTVscjNwaHZfMjAyMDExMDVUMTgwMDAwWiBzYWx0c3RhY2suY29tX21kNzNjM3VmY3MyZXFic21tbmlrZTRlbTgwQGc&tmsrc=saltstack.com_md73c3ufcs2eqbsmmnike4em80%40group.calendar.google.com&scp=ALL) 11 AM MST and 6 PM UTC
+- [Docs Working Group](https://calendar.google.com/event?action=TEMPLATE&tmeid=dWUya2xjN2NxZWMwazlxYjJlanBlcmJ0OWxfMjAyMDExMTJUMjEwMDAwWiBzYWx0c3RhY2suY29tX21kNzNjM3VmY3MyZXFic21tbmlrZTRlbTgwQGc&tmsrc=saltstack.com_md73c3ufcs2eqbsmmnike4em80%40group.calendar.google.com&scp=ALL) 1 PM MST and 8 PM UTC
+
 # Week of 2020-NOV-09
 
 ## Releases, SEPs, and General Updates
