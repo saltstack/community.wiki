@@ -1,5 +1,12 @@
 _Open Hour meeting videos are available on [YouTube](https://www.youtube.com/playlist?list=PL9svBjLDUl_-XfmQSCgE_uislHD_rRKfu)._
 
+#2020-11-19 Open Hour Agenda
+
+- General news and updates
+- Existing SEPs
+- Retrospective [Form link](https://forms.gle/RVjvdMwYJvfEHWiXA)
+- Brief Q&A 
+
 # 2020-11-12 Open Hour Agenda
 
 - General updates
