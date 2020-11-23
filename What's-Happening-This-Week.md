@@ -2,7 +2,7 @@
 ## Releases, SEPs, and General Updates
 - A critical bug was found and it was fixed in 3002.2, but needs to be corrected in 3001, 3000 and 2019. A Bugfix release is being planned for mid-December 2020 - more about details will be shared this week
 - There are a few new SEPs to be created and in December the SEPs will get an overhaul in process
-- It is short week in the US for the Thanksgiving Holiday and No Open Hour will be held
+- It is short week in the US for the Thanksgiving Holiday and No Open Hour will be held - last week's meeting notes will be published Monday or Tuesday (Sage has been busy and a bit behind, but will get caught up this week) You can see the [video](https://youtu.be/93PCV0EHKAY) and slides will be posted soon
 
 ## Core Team Focus
 - Al planning and bugfix release for Dec
