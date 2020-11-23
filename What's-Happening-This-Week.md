@@ -1,3 +1,22 @@
+# Week of 2020-NOV-23
+## Releases, SEPs, and General Updates
+- A critical bug was found and it was fixed in 3002.2, but needs to be corrected in 3001, 3000 and 2019. A Bugfix release is being planned for mid-December 2020 - more about details will be shared this week
+- There are a few new SEPs to be created and in December the SEPs will get an overhaul in process
+- It is short week in the US for the Thanksgiving Holiday and No Open Hour will be held
+
+## Core Team Focus
+- Al planning and bugfix release for Dec
+- PyTests staying green
+- Triage new issues
+- PR reviews
+
+## Events
+### Tuesday, NOV-24
+
+- [Salt Formulas Working Group](https://calendar.google.com/event?action=TEMPLATE&tmeid=NDRwNHZmZzBsc3FtYzRwdTVucXU0MjBudjRfMjAyMDExMTBUMTYwMDAwWiBzYWx0c3RhY2suY29tX21kNzNjM3VmY3MyZXFic21tbmlrZTRlbTgwQGc&tmsrc=saltstack.com_md73c3ufcs2eqbsmmnike4em80%40group.calendar.google.com&scp=ALL) 9 AM MST and 4 PM UTC
+- [Triage Tuesday](https://calendar.google.com/event?action=TEMPLATE&tmeid=N2UzcGxoZTBpbDJ1ZmVoMWRoZ3E1NjJncWhfMjAyMDExMDNUMTczMDAwWiBzYWx0c3RhY2suY29tX21kNzNjM3VmY3MyZXFic21tbmlrZTRlbTgwQGc&tmsrc=saltstack.com_md73c3ufcs2eqbsmmnike4em80%40group.calendar.google.com) 10:30 AM MST and 5:30 PM UTC
+[Twitch Tuesday streaming Test Clinic](https://calendar.google.com/event?action=TEMPLATE&tmeid=aGRibnExOG1mNnVvcWoxc2VrcWZqanRwMmxfMjAyMDExMDNUMjAwMDAwWiBzYWx0c3RhY2suY29tX21kNzNjM3VmY3MyZXFic21tbmlrZTRlbTgwQGc&tmsrc=saltstack.com_md73c3ufcs2eqbsmmnike4em80%40group.calendar.google.com&scp=ALL) 1 - 3 PM MST and 8 - 10 PM UTC
+
 # Week of 2020-NOV-16
 
 ## Releases, SEPs, and General Updates
