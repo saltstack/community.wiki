@@ -20,7 +20,7 @@ _New Calendar! There will be overlap until the start of the new year._
 
 ### Thursday, DEC-03
 - Twitch Stream Test Clinic 9 - 11 AM MST and 4 - 6 PM UTC [https://www.twitch.tv/saltstackinc](https://www.twitch.tv/saltstackinc)
-- Salt Community Open Hour [Zoom Meeting Link] (https://VMware.zoom.us/j/94718881546?pwd=Q2lYU1lXYTRkM0hIaEpGNXBzTHpJZz09) 11 AM MST and 6 PM UTC
+- Salt Community Open Hour [Zoom Meeting Link](https://VMware.zoom.us/j/94718881546?pwd=Q2lYU1lXYTRkM0hIaEpGNXBzTHpJZz09) 11 AM MST and 6 PM UTC
 - Docs Clinic 1 PM MST and 8 PM UTC [https://www.twitch.tv/saltstackinc](https://www.twitch.tv/saltstackinc)
 
 # Week of 2020-NOV-23
