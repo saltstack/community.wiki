@@ -13,14 +13,15 @@ _DRAFT_
 
 ## Events
 _New Calendar! There will be overlap until the start of the new year._
+[HTML link](https://outlook.office365.com/owa/calendar/105f69bacd4541baa849529aed37eb2d@vmware.com/434ec2155b2b4cce90144c87f0dd03d56626754050155294962/calendar.html) and [ICS link](https://outlook.office365.com/owa/calendar/105f69bacd4541baa849529aed37eb2d@vmware.com/434ec2155b2b4cce90144c87f0dd03d56626754050155294962/calendar.ics)
 ### Tuesday, DEC-01
-- Triage Tuesday with the Core Team [Zoom ID](https://saltstack.zoom.us/j/98125677578) 10:30-11:30 AM MT | 4:30-5:30 PM UTC
-- Twitch Testing Stream 1-2 PM MT | 7-8 PM UTC
+- Triage Tuesday with the Core Team [Zoom Meeting Link](https://VMware.zoom.us/j/98744798113?pwd=WkhoN09IK1dOczI2dVVHb0JzQ3ZJZz09) 10:30-11:30 AM MT | 4:30-5:30 PM UTC
+- Twitch Testing Stream 1-2 PM MT | 7-8 PM UTC [https://www.twitch.tv/saltstackinc](https://www.twitch.tv/saltstackinc)
 
 ### Thursday, DEC-03
-- [Twitch Thursday streaming Test Clinic](https://calendar.google.com/event?action=TEMPLATE&tmeid=MjNuMG4xbGtldjlqZ3ZqOW9ia25zaHRrZXBfMjAyMDExMDVUMTYwMDAwWiBzYWx0c3RhY2suY29tX21kNzNjM3VmY3MyZXFic21tbmlrZTRlbTgwQGc&tmsrc=saltstack.com_md73c3ufcs2eqbsmmnike4em80%40group.calendar.google.com&scp=ALL) 9 - 11 AM MST and 4 - 6 PM UTC
-- Salt Community Open Hour via [Zoom and streaming on Twitch](https://calendar.google.com/event?action=TEMPLATE&tmeid=MTdoOTY3Yzc0cTN1NDU5cDU1YTVscjNwaHZfMjAyMDExMDVUMTgwMDAwWiBzYWx0c3RhY2suY29tX21kNzNjM3VmY3MyZXFic21tbmlrZTRlbTgwQGc&tmsrc=saltstack.com_md73c3ufcs2eqbsmmnike4em80%40group.calendar.google.com&scp=ALL) 11 AM MST and 6 PM UTC
-- [Docs Working Group](https://calendar.google.com/event?action=TEMPLATE&tmeid=dWUya2xjN2NxZWMwazlxYjJlanBlcmJ0OWxfMjAyMDExMTJUMjEwMDAwWiBzYWx0c3RhY2suY29tX21kNzNjM3VmY3MyZXFic21tbmlrZTRlbTgwQGc&tmsrc=saltstack.com_md73c3ufcs2eqbsmmnike4em80%40group.calendar.google.com&scp=ALL) 1 PM MST and 8 PM UTC
+- Twitch Stream Test Clinic 9 - 11 AM MST and 4 - 6 PM UTC [https://www.twitch.tv/saltstackinc](https://www.twitch.tv/saltstackinc)
+- Salt Community Open Hour [Zoom Meeting Link] (https://VMware.zoom.us/j/94718881546?pwd=Q2lYU1lXYTRkM0hIaEpGNXBzTHpJZz09) 11 AM MST and 6 PM UTC
+- Docs Clinic 1 PM MST and 8 PM UTC [https://www.twitch.tv/saltstackinc](https://www.twitch.tv/saltstackinc)
 
 # Week of 2020-NOV-23
 ## Releases, SEPs, and General Updates
