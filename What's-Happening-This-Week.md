@@ -1,5 +1,5 @@
 # Week of 2020-11-30
-_DRAFT_
+
 ## Releases, SEPs, and General Updates
 - Bugfix release is being planned for mid-December 2020 - more about details are still to be communicated
 - [Open SEPs](https://github.com/saltstack/salt-enhancement-proposals/pulls)
