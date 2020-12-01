@@ -27,8 +27,9 @@ _Open Hour meeting videos are available on [YouTube](https://www.youtube.com/pla
 - How is the SEP process going (Gareth)?
 - [SEP 26](https://github.com/saltstack/salt-enhancement-proposals/pull/34) any update with this - it needs to be merged (admin tasks), and you can see more details in the salt-pkg repo in gitlab: https://gitlab.com/saltstack/open/salt-pkg/-/issues?label_name%5B%5D=Tiamat
 
-POLL! We want to hear from you! <need link from Pedro>
-Sage to send this to the salt-users mailing list and general announcements <still pending as of 2020-DEC-01 _SAGE_>
+POLL! We want to hear from you! In [this comment](https://github.com/saltstack/salt-enhancement-proposals/pull/34#issuecomment-716729890) in SEP 26 Pedro has a two question poll, please read and give us feed back in the comment you can click on the response you want to vote for.
+
+Sage to send this to the salt-users mailing list and general announcements - also sent 2020-DEC-01 to salt-users, salt-packagers and here in the meeting notes.
 
 
 ## Retro
