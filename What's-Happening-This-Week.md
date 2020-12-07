@@ -1,3 +1,32 @@
+# Week of 2020-DEC-07
+
+## Releases, SEPs, and General Updates
+- Bugfix release is being planned for Wed, 2020-DEC-16 (more details can be found in the [Open Hour Meeting Notes for 2020-DEC-03](https://github.com/saltstack/community/wiki/Open-Hour-Agendas-and-Notes:-2020-12#2020-dec-03-open-hour-meeting-notes))
+
+- [Open SEPs](https://github.com/saltstack/salt-enhancement-proposals/pulls)
+
+## Core Team Focus
+- Bugfix Release tasks
+- Aluminium Release finish planning
+- Triage new issues
+- PR reviews
+
+## Events
+_New Calendar! There will be overlap until the start of the new year._
+[HTML link](https://outlook.office365.com/owa/calendar/105f69bacd4541baa849529aed37eb2d@vmware.com/434ec2155b2b4cce90144c87f0dd03d56626754050155294962/calendar.html) and [ICS link](https://outlook.office365.com/owa/calendar/105f69bacd4541baa849529aed37eb2d@vmware.com/434ec2155b2b4cce90144c87f0dd03d56626754050155294962/calendar.ics)
+
+### Tuesday, DEC-08
+- Salt Formulas Working Group 9 AM MST and 4 PM UTC (Zoom Meeting see above calendar for specific links)
+- Triage Tuesday 10:30 AM MST and 5:30 PM UTC (Zoom Meeting see above calendar for specific links)
+- Twitch Tuesday streaming Test Clinic 1 - 3 PM MST and 8 - 10 PM UTC www.twitch.tv/saltstackinc
+
+### Wednesday, DEC-09
+- Test and Release Working Group 9 AM MST and 4 PM UTC (Zoom Meeting see above calendar for specific links)
+
+### Thursday, DEC-10
+- Salt Community Open Hour 11 AM MST and 5 PM UTC (Zoom Meeting see above calendar for specific links) 
+
+
 # Week of 2020-11-30
 
 ## Releases, SEPs, and General Updates
