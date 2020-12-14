@@ -1,3 +1,39 @@
+# Week of 2020-DEC-14
+
+## Releases, SEPs, and General Updates
+
+- Check out the new Salt Project branding here and share your thoughts!
+- Bugfix release is being planned for Wed, 2020-DEC-16 (more details can be found in the [Open Hour Meeting Notes for 2020-DEC-03](https://github.com/saltstack/community/wiki/Open-Hour-Agendas-and-Notes:-2020-12#2020-dec-03-open-hour-meeting-notes))
+- [Open SEPs](https://github.com/saltstack/salt-enhancement-proposals/pulls)
+- Enjoy the holiday season! We will not be having any community events from December 21 - January 1. We look forward to January when we will have several big, exciting announcements!!
+
+## Core Team Focus
+- Bugfix Release tasks for Wednesday's Release
+- Fix any test failures in teh test suite
+- Triage new issues
+- PR reviews
+- Merging passing PRs with reviews
+
+
+## Events
+
+
+_New Calendar! There will be overlap until the start of the new year._
+[HTML link](https://outlook.office365.com/owa/calendar/105f69bacd4541baa849529aed37eb2d@vmware.com/434ec2155b2b4cce90144c87f0dd03d56626754050155294962/calendar.html) and [ICS link](https://outlook.office365.com/owa/calendar/105f69bacd4541baa849529aed37eb2d@vmware.com/434ec2155b2b4cce90144c87f0dd03d56626754050155294962/calendar.ics)
+
+### Monday, DEC-14
+- Salt Cloud Working Group 5 PM MST / MIDNIGHT UTC (Zoom Meeting see above calendar for specific links)
+
+### Tuesday, DEC-15
+- Salt Windows Working Group 10 AM MST / 6 PM UTC (Zoom Meeting see above calendar for specific links)
+- Salt MacOS Working Group 11AM MST / 7 PM UTC (Zoom Meeting see above calendar for specific links)
+- Triage Tuesday 10:30 AM MST / 5:30 PM UTC (Zoom Meeting see above calendar for specific links)
+- Twitch Tuesday streaming Test Clinic 1 - 3 PM MST / 8 - 10 PM UTC www.twitch.tv/saltstackinc
+ 
+### Thursday, DEC-17
+- Salt Community Open Hour 11 AM MST and 5 PM UTC (Zoom Meeting see above calendar for specific links)
+- Twitch Tuesday streaming Docs Clinic 2 - 3 PM MST / 9 - 10 PM UTC www.twitch.tv/saltstackinc
+
 # Week of 2020-DEC-07
 
 ## Releases, SEPs, and General Updates
