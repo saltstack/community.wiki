@@ -1,3 +1,72 @@
+# 2020-DEC-10 Open Hour Agenda
+
+- General updates
+- How-to: use salt to update salt minions salt version
+- Docs Working Group
+- Existing SEPs
+- Discussion and Q&A
+- [PDF of the slide deck](https://github.com/saltstack/community/blob/master/doc/Open%20Hour%202020-DEC-10.pdf)
+- [YouTube Video Link](https://youtu.be/wh83jyqlFYI)
+
+## 2020-DEC-10 Open Hour Meeting Notes 
+
+## General Updates
+
+### Bugfix Release: Dec 16th, Wednesday
+
+- Fixed in 3002.2
+- Fixes in versions: 3001, 3000, and 2019
+- Affect Salt-SSH using TTY and issues with the generated key with SSH, it was setting a password of open and closed quotes instead of not setting a password. Closed issue describing the fix in 3002.2: https://github.com/saltstack/salt/issues/58922 
+
+### Community Calendar
+
+- Google Calendar still exists and has the same information with new meeting IDs [Google Calendar](https://calendar.google.com/calendar/u/0/r?cid=c2FsdHN0YWNrLmNvbV9tZDczYzN1ZmNzMmVxYnNtbW5pa2U0ZW04MEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t) until the end of the year
+- New Outlook Calendar links [HTML](https://outlook.office365.com/owa/calendar/105f69bacd4541baa849529aed37eb2d@vmware.com/434ec2155b2b4cce90144c87f0dd03d56626754050155294962/calendar.html) or [ICS](https://outlook.office365.com/owa/calendar/105f69bacd4541baa849529aed37eb2d@vmware.com/434ec2155b2b4cce90144c87f0dd03d56626754050155294962/calendar.ics)
+
+### How-to use salt to update salt minions salt version
+
+- Docs: How-to: use salt to update minions to new salt version
+https://docs.saltstack.com/en/latest/faq.html#what-is-the- best-way-to-restart-a-salt-minion-daemon-using-salt-after-upgrade
+_From Wayne quick transcription on IRC live:_
+- gareth> not sure about packages, but I think an upgrade on a systemd platform will restart salt >you can't just do a `salt \* service.restart`, because it drops the return message >a salt runner can be helpful
+- Erik> when we do config updates we use a cmd.run with bg=True to do a salt-call service restart
+- gareth> salt-call with start its *own* minion
+- erik> yeah, it's not in its own cgroup
+- Andrew> Just have a 3000.2 memory leak question
+(3002?)
+- > what is the style of memory leak I should look for?
+(assorted memory leak discussion) nothing new
+
+## The Documentation Group, and Docs Clinics
+
+- Docs Working Group today 2 PM MST
+- Checkout the [SaltStack Documentation playlist on YouTube](https://www.youtube.com/watch?v=-zVgjhsFv1U&list=PL9svBjLDUl_9uKyNTiBHjO6HDmquR83Ja)
+
+## Existing SEPs
+
+[All PRs in the SEPs repo](https://github.com/saltstack/salt-enhancement-proposals/) represent open discussions on **Salt Enhancement Proposals**.
+
+- Several current SEPs
+- We want to hear from you!
+- We will continue to work through these and looking at the process
+- Community Advisory Board in the new year
+
+## Discussion Q&A
+_From Wayne live transcript in IRC:_
+
+- ??> when will the new community site appear?
+- sage> not sure, but we should know about it in January, I'm pushing for the community site to be release in January
+- sage> had an internal meeting with the VMWare open source group(s) and there's some really good resources and support there
+- Ken> Do we know what's happening with CentOS8?
+- Tom> we'll probably still be supporting CentOS (stream) > there's a "rocky" linux, that might maintain the CentOS-style > a lot of people are invested in making a stable CentOS release, so we'll have to see what comes out of this (not unexpected) disruption
+- sage> in the past we've had roadmaps where we show a timeline for support, and even a future roadmap for support > right now it's just an idea, but this could be useful for this type of circumstance
+- Erik> Are we using Python 3.9 yet?
+- Wayne> I know it's in our Nox config
+- Bryce> Yeah, Fedora is already on 3.9, so that's out there
+- Erik> Working on a PR for some yum bit rot. Newer distros name some of these plugins differently
+- Sage> I was looking through the backlog and noticed that there was something still assigned to Erik - not sure if you're actually working on it
+- sage> we'll be off for a couple of weeks at the holidays
+
 # 2020-DEC-03 Open Hour Agenda
 
 - General updates
