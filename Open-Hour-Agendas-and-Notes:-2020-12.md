@@ -1,3 +1,14 @@
+# 2020-DEC-17 Open Hour Agenda
+
+- General updates
+- Docs Clinic Today
+- Existing SEPs
+- Discussion and Q&A
+
+# 2020-DEC-17 Meeting Notes
+
+
+
 # 2020-DEC-10 Open Hour Agenda
 
 - General updates
