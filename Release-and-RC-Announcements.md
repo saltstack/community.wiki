@@ -7,7 +7,7 @@ We are pleased to announce a release of Salt!
 
 https://docs.saltstack.com/en/3001/topics/releases/3001.4.html
 
-https://docs.saltstack.com/en/3001/topics/releases/3000.4.html
+https://docs.saltstack.com/en/3001/topics/releases/3000.6.html
 
 https://docs.saltstack.com/en/3001/topics/releases/2019.2.8.html
 
@@ -23,7 +23,7 @@ http://repo.saltstack.com
 
 https://pypi.python.org/pypi/salt/3001.4
 
-https://pypi.python.org/pypi/salt/3000.4
+https://pypi.python.org/pypi/salt/3000.6
 
 https://pypi.python.org/pypi/salt/2019.2.8
 
