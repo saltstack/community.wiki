@@ -1,3 +1,37 @@
+## 2020-DEC
+### Bugfix Releases
+
+We are pleased to announce a release of Salt!
+
+### Release notes can be found here:
+
+https://docs.saltstack.com/en/3001/topics/releases/3001.4.html
+
+https://docs.saltstack.com/en/3001/topics/releases/3000.4.html
+
+https://docs.saltstack.com/en/3001/topics/releases/2019.2.8.html
+
+### Changelog can be found here:
+
+https://github.com/saltstack/salt/blob/master/CHANGELOG.md
+
+### Instructions for installing the latest packages can be found here:
+
+http://repo.saltstack.com
+
+### Sources are available on PyPI:
+
+https://pypi.python.org/pypi/salt/3001.4
+
+https://pypi.python.org/pypi/salt/3000.4
+
+https://pypi.python.org/pypi/salt/2019.2.8
+
+Please note that this means that the version of Salt in /latest/ on the SaltStack repo has changed. If you wish to pin to a specific release rather than updating to the latest version, please follow the instructions on repo.saltstack.com for each distribution.
+
+Thank you, all for your contributions.
+
+
 ## 2020-NOV
 ### 3002.2 Release
 We are pleased to announce the 3002.2 release of Salt!
