@@ -82,7 +82,9 @@ For the related SEP discussion: [SEP 27 - Create Community Advisory Board](https
 > So we'd still need to have map.jinja to merge secrets and non-secrets?
 
 
-- Someone on the formulas Working Group has been working on something similar to this and has a prototype in the [openssh-formula](https://github.com/saltstack-formulas/openssh-formula).
+- [@baby-gnu](https://github.com/baby-gnu) from the Formulas Working Group has been working on something similar to this and has a prototype in the [openssh-formula](https://github.com/saltstack-formulas/openssh-formula). See the documentation for `map.jinja` for merging secrets (from pillars) with non-secrets (from the filesystem):
+  - WIP PR: [feat(map): use targeting like syntax for configuration](https://github.com/saltstack-formulas/openssh-formula/pull/191/files)
+  - WIP Documentation: [map.jinja](https://github.com/saltstack-formulas/openssh-formula/blob/ce9f1b54f53a0727044a3ddfc3227a26a3c462fb/docs/map.jinja.rst)
 - [SDB](https://docs.saltstack.com/en/latest/topics/sdb/index.html) should also be looked at as another way of storing and retrieving data.
   - Lookups in sdb should be faster than reading from pillars directly anyway since it's just a datastore.
   - Maybe an expansion of SDB's capabilities is needed if it currently doesn't support the use case here? An [SDB module](https://docs.saltstack.com/en/latest/topics/sdb/index.html#writing-sdb-modules) which reads from a pillar-esque top file could be helpful.
