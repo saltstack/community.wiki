@@ -1,3 +1,36 @@
+# Week of 2021-JAN-04
+
+## Releases, SEPs, and General Updates 
+
+- Happy New Year! Stay tuned for some exciting announcements later this month from the Salt Project team! 
+- [Open SEPs](https://github.com/saltstack/salt-enhancement-proposals/pulls)
+- If you’re interested in speaking at an upcoming virtual event for Salt Project to discuss a relevant topic or share how you use Salt in your environment, please contact Janae Andrus, Salt Community Manager, at janaea@vmware.com or on slack. 
+
+## Core Team Focus 
+
+- Triage new issues 
+- PR reviews 
+- Merging passing PRs with reviews 
+
+## Events
+
+_New Calendar!_ [HTML link](https://outlook.office365.com/owa/calendar/105f69bacd4541baa849529aed37eb2d@vmware.com/434ec2155b2b4cce90144c87f0dd03d56626754050155294962/calendar.html) and [ICS link](https://outlook.office365.com/owa/calendar/105f69bacd4541baa849529aed37eb2d@vmware.com/434ec2155b2b4cce90144c87f0dd03d56626754050155294962/calendar.ics)
+
+## Tuesday, JAN-05 
+
+- Salt Formulas Working Group 9 AM MST / 5 PM UTC (Zoom Meeting see above calendar for specific links) 
+- Triage Tuesday 10:30 AM MST / 5:30 PM UTC (Zoom Meeting see above calendar for specific links) 
+- Twitch Tuesday streaming Test Clinic 1 - 3 PM MST / 8 - 10 PM UTC www.twitch.tv/saltstackinc 
+
+## Thursday, JAN-07 
+
+- Salt Community Open Hour 11 AM MST and 5 PM UTC (Zoom Meeting see above calendar for specific links) 
+- Twitch Tuesday streaming Docs Clinic 2 - 3 PM MST / 9 - 10 PM UTC www.twitch.tv/saltstackinc 
+
+## Wednesday, JAN-20 
+
+- Salt Project Virtual Event! Stay tuned for calendar link and details. 5 PM MST. Save the date!  
+
 # Week of 2020-DEC-14
 
 ## Releases, SEPs, and General Updates
