@@ -4,6 +4,7 @@
 - Docs Working Group
 - Salt Lifecycle Enforcement
 - General Q&A
+- YouTube Video [Link](https://youtu.be/WnL9X6c1Nhk)
 
 # 2021-JAN-07 Meeting Notes
 
