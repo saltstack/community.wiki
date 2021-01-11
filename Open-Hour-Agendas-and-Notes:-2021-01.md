@@ -5,6 +5,7 @@
 - Salt Lifecycle Enforcement
 - General Q&A
 - YouTube Video [Link](https://youtu.be/WnL9X6c1Nhk)
+- PDF of Slides can be found [here](https://github.com/saltstack/community/blob/master/doc/Open%20Hour%202021-JAN-07.pdf)
 
 # 2021-JAN-07 Meeting Notes
 
