@@ -4,7 +4,7 @@
 
 - NEW DOCS LOCATION: docs.saltproject.io  
 - Aluminium Release RC Date changed from Jan 27 to Feb 04 - Please take note  
-- Please see our announcement today regarding the [Salt Lifecycle Enforcement]
+- Please see our announcement today regarding the [Salt Lifecycle Enforcement](https://github.com/saltstack/community/wiki/Announcements#2020-12-16-salt-lifecycle-enforcement)
 - As part of rebranding there will be additional redirects put in place for existing URLs, more details will be communicated soon 
 - Open SEPs 
 - Want to speak at an upcoming virtual event for Salt Project to discuss a relevant topic or share how you use Salt in your environment, please contact Janae Andrus, Salt Community Manager, at janaea@vmware.com or on Community Slack @Janae 
