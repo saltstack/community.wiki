@@ -1,3 +1,34 @@
+# Week of 2021-JAN-18 
+
+## Releases, SEPs, and General Updates 
+
+- NEW DOCS LOCATION: docs.saltproject.io  
+- Aluminium Release RC Date changed from Jan 27 to Feb 04 - Please take note  
+- Please see our announcement today regarding the [Salt Lifecycle Enforcement]
+- As part of rebranding there will be additional redirects put in place for existing URLs, more details will be communicated soon 
+- Open SEPs 
+- Want to speak at an upcoming virtual event for Salt Project to discuss a relevant topic or share how you use Salt in your environment, please contact Janae Andrus, Salt Community Manager, at janaea@vmware.com or on Community Slack @Janae 
+
+## Core Team Focus 
+- Triage new issues 
+- PR reviews 
+- Merging passing PRs with reviews 
+
+## Events 
+
+*Tuesday, JAN-19* 
+
+- Salt Windows Working Group 9 AM MST / 5 PM UTC [Zoom Meeting Link](https://VMware.zoom.us/j/97041095203?pwd=TW1QcE9hcXZrQ2xSUlpLWEhqOHpmdz09)  
+- Salt MacOS Working Group 9 AM MST / 5 PM UTC [Zoom Meeting Link](https://VMware.zoom.us/j/94466088997?pwd=OGNKdWR3aHF4MWt5cWhEWHdMNDlQdz09) 
+- Triage Tuesday 10:30 AM MST / 5:30 PM UTC [Zoom Meeting Link](https://VMware.zoom.us/j/98744798113?pwd=WkhoN09IK1dOczI2dVVHb0JzQ3ZJZz09) 
+- Twitch Tuesday streaming Test Clinic 1 - 3 PM MST / 8 - 10 PM UTC www.twitch.tv/saltstackinc 
+
+*Thursday, JAN-21* 
+
+- Salt Community Open Hour 11 AM MST / 5 PM UTC [Zoom Meeting Link]( https://VMware.zoom.us/j/94718881546?pwd=Q2lYU1lXYTRkM0hIaEpGNXBzTHpJZz09)
+- Salt Community Docs Working Group 2 - 3 PM MST / 9 - 10 PM UTC [Zoom Meeting Link](https://VMware.zoom.us/j/95194635069?pwd=YzA3SnFsd2xsYnRMTHVjYWg2TnFSQT09) 
+
+
 # Week of 2021-JAN-11
 
 ## Releases, SEPs, and General Updates 
