@@ -21,7 +21,7 @@
 - CVE Release Feb 4th ​
 - Official announcement will be made today via the RSS Security feed​
 - Aluminium Release delayed – March 31
-(image)
+![](https://github.com/saltstack/community/blob/master/doc/AL%20Milestones%20March%20Release%20delay.jpg)
 
 ### Docs Working Group
 
