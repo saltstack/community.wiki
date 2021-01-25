@@ -1,3 +1,41 @@
+# 2021-JAN-21 
+
+## Agenda
+
+- General Updates
+- Aluminium Release
+- Docs Working Group Today
+- General Q&A
+- YouTube Video [Link](https://youtu.be/8gKMDzSCP1g)
+
+## Meeting Notes
+
+### General Updates
+
+- docs.saltproject.io is live​
+- Other URL redirects will go live in February​
+- Virtual Meetup yesterday with Tom Hatch and Suzanne Ambiel is on [YouTube](https://youtu.be/dwClVooc2ik)
+- Salt Air being revived – launching in February​
+
+### Release Updates
+- CVE Release Feb 4th ​
+- Official announcement will be made today via the RSS Security feed​
+- Aluminium Release delayed – March 31
+(image)
+
+### Docs Working Group
+
+- Today!
+- Thursdays, 2PM US MT / 8PM UTC
+  - Weekly rotations between Working Group Zoom calls, and Twitch Docs Clinic streams
+- [Twitch SaltStackInc](https://twitch.tv/saltstackinc)
+
+### General Q&A
+_From IRC written by the amazing Wayne Werner_
+
+(needed)
+
+
 # 2021-JAN-14 Open Hour Agenda
 
 - General Updates
