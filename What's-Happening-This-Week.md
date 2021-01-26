@@ -1,3 +1,33 @@
+# Week of 2021-JAN-25 
+
+## Releases, SEPs, and General Updates 
+- New docs location: docs.saltproject.io  
+- Aluminium Release is delayed to March 31st due to the CVE Release on February 4th   
+- As part of rebranding there will be additional redirects put in place for existing URLs, more details will be communicated soon 
+- [Open SEPs](https://github.com/saltstack/salt-enhancement-proposals/pulls)
+- Want to speak at an upcoming virtual event for Salt Project to discuss a relevant topic or share how you use Salt in your environment, please contact Janae Andrus, Salt Community Manager, at janaea@vmware.com or on [Community Slack](https://saltstackcommunity.slack.com/) @Janae 
+
+## Core Team Focus 
+
+- CVE Release tasks  
+- Triage new issues 
+- PR reviews 
+- Merging passing PRs with reviews 
+
+## Events 
+
+_Calendar [HTML link](https://outlook.office365.com/owa/calendar/105f69bacd4541baa849529aed37eb2d@vmware.com/434ec2155b2b4cce90144c87f0dd03d56626754050155294962/calendar.html) and [ICS link](https://outlook.office365.com/owa/calendar/105f69bacd4541baa849529aed37eb2d@vmware.com/434ec2155b2b4cce90144c87f0dd03d56626754050155294962/calendar.ics)_ 
+
+### Tuesday, JAN-26 
+- Triage Tuesday 10:30 AM MST / 5:30 PM UTC [Zoom Meeting Link](https://VMware.zoom.us/j/98744798113?pwd=WkhoN09IK1dOczI2dVVHb0JzQ3ZJZz09) 
+- Twitch Tuesday streaming Test Clinic 1 - 3 PM MST / 8 - 10 PM UTC www.twitch.tv/saltstackinc 
+
+### Thursday, JAN-28 
+Salt Community Open Hour 11 AM MST / 5 PM UTC [Zoom Meeting Link]( https://VMware.zoom.us/j/94718881546?pwd=Q2lYU1lXYTRkM0hIaEpGNXBzTHpJZz09)
+- Salt Community Docs Clinic 2 - 3 PM MST / 9 - 10 PM UTC Twitch Streaming Link 
+TwitchTwitch
+
+
 # Week of 2021-JAN-18 
 
 ## Releases, SEPs, and General Updates 
