@@ -23,7 +23,7 @@ _Calendar [HTML link](https://outlook.office365.com/owa/calendar/105f69bacd4541b
 - Twitch Tuesday streaming Test Clinic 1 - 3 PM MST / 8 - 10 PM UTC www.twitch.tv/saltstackinc 
 
 ### Thursday, JAN-28 
-Salt Community Open Hour 11 AM MST / 5 PM UTC [Zoom Meeting Link]( https://VMware.zoom.us/j/94718881546?pwd=Q2lYU1lXYTRkM0hIaEpGNXBzTHpJZz09)
+- Salt Community Open Hour 11 AM MST / 5 PM UTC [Zoom Meeting Link]( https://VMware.zoom.us/j/94718881546?pwd=Q2lYU1lXYTRkM0hIaEpGNXBzTHpJZz09)
 - Salt Community Docs Clinic 2 - 3 PM MST / 9 - 10 PM UTC Twitch Streaming Link 
 TwitchTwitch
 
