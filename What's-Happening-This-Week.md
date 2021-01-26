@@ -2,7 +2,7 @@
 
 ## Releases, SEPs, and General Updates 
 - New docs location: docs.saltproject.io  
-- Aluminium Release is delayed to March 31st due to the CVE Release on February 4th   
+- Aluminium Release is delayed to March 31st due to the CVE Release on February 4th ![](https://github.com/saltstack/community/blob/master/doc/AL%20Milestones%20March%20Release%20delay.jpg)   
 - As part of rebranding there will be additional redirects put in place for existing URLs, more details will be communicated soon 
 - [Open SEPs](https://github.com/saltstack/salt-enhancement-proposals/pulls)
 - Want to speak at an upcoming virtual event for Salt Project to discuss a relevant topic or share how you use Salt in your environment, please contact Janae Andrus, Salt Community Manager, at janaea@vmware.com or on [Community Slack](https://saltstackcommunity.slack.com/) @Janae 
