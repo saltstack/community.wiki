@@ -1,3 +1,5 @@
+# moved to https://saltproject.io/whats-happening-latest/
+
 # Week of 2021-JAN-25 
 
 ## Releases, SEPs, and General Updates 
