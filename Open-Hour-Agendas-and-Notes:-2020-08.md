@@ -15,7 +15,7 @@ _Open Hour meeting videos are available on [YouTube](https://www.youtube.com/pla
 - Events
 
 ## Meeting Notes
-- SaltConf 2020-OCT-29 Call for Speakers saltconf.com many topics and want community proposals, more details to come!
+- SaltConf 2020-OCT-29 Call for Speakers saltproject.io many topics and want community proposals, more details to come!
 - PR Cleanup calculation of template sls/tpl context (https://github.com/saltstack/salt/pull/58238)
    - within templates there are many variables available, several have not been documented
    - some of these variables have been recommended
