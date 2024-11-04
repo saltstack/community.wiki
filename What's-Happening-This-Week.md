@@ -344,7 +344,7 @@ Last Week's Open Hour Agenda, Meeting Notes and Link to YouTube can be found [he
 - Twitch Testing Stream (1-2 PM MT | 7-8 PM UTC
 
 ### Thursday, OCT-29
-- SaltConf20 Virtual Event [saltconf.com](saltproject.io)
+- SaltConf20 Virtual Event [saltconf](saltproject.io)
 - [SaltConf Agenda](https://saltproject.io)
 - Community Champion announced, you can still nominate [here](https://forms.gle/D7XFSKbrRsf96sDR9)
 - Salt Troubleshooting Contest [request your spot here](https://docs.google.com/forms/d/e/1FAIpQLSdeehIClf17liqvznkBVOPpUUGs3ngwtzXxmIsd0A3nc5F8eg/viewform) closes Tue, OCT-27 at midnight US MT
@@ -358,7 +358,7 @@ Last Week's Open Hour Agenda, Meeting Notes and Link to YouTube can be found [he
 - And many of our amazing Community Members such as Nicholas Hughes, Elias Probst, Mircea Ulinic, Randy Thompson and more
 
 
-_no Community Open Hour will be held this week, join us instead at [saltconf.com](saltproject.io)_
+_no Community Open Hour will be held this week, join us instead at [saltconf](saltproject.io)_
 
 # Week of 2020-10-19
 ## Releases, SEPs, and Updates
