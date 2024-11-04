@@ -335,7 +335,7 @@ Last Week's Open Hour Agenda, Meeting Notes and Link to YouTube can be found [he
 - Magnesium point release issues
 - Triage new issues
 - PR reviews
-- [SaltConf20](saltconf.com)
+- [SaltConf20](saltproject.io)
 
 ## Events
 ### Tuesday, OCT-27
@@ -344,8 +344,8 @@ Last Week's Open Hour Agenda, Meeting Notes and Link to YouTube can be found [he
 - Twitch Testing Stream (1-2 PM MT | 7-8 PM UTC
 
 ### Thursday, OCT-29
-- SaltConf20 Virtual Event [saltconf.com](saltconf.com)
-- [SaltConf Agenda](https://saltconf.com/saltconf20-virtual/saltconf20-agenda/)
+- SaltConf20 Virtual Event [saltconf.com](saltproject.io)
+- [SaltConf Agenda](https://saltproject.io)
 - Community Champion announced, you can still nominate [here](https://forms.gle/D7XFSKbrRsf96sDR9)
 - Salt Troubleshooting Contest [request your spot here](https://docs.google.com/forms/d/e/1FAIpQLSdeehIClf17liqvznkBVOPpUUGs3ngwtzXxmIsd0A3nc5F8eg/viewform) closes Tue, OCT-27 at midnight US MT
 - Plus Beginner Labs and a Demo Jam!
@@ -358,7 +358,7 @@ Last Week's Open Hour Agenda, Meeting Notes and Link to YouTube can be found [he
 - And many of our amazing Community Members such as Nicholas Hughes, Elias Probst, Mircea Ulinic, Randy Thompson and more
 
 
-_no Community Open Hour will be held this week, join us instead at [saltconf.com](saltconf.com)_
+_no Community Open Hour will be held this week, join us instead at [saltconf.com](saltproject.io)_
 
 # Week of 2020-10-19
 ## Releases, SEPs, and Updates
@@ -446,7 +446,7 @@ _see all open SEPs [here](https://github.com/saltstack/salt-enhancement-proposal
 - [Community Open Hour](https://github.com/saltstack/community/wiki/About-the-Salt-Community-Open-Hour): Thursday at 11:00am MT/5:00pm UTC on via Zoom and Twitch with SaltStack Community Manager Cassandra Faris. Please submit topic suggestions via Slack, IRC, or the [Google Form](https://docs.google.com/forms/d/1rA5C3fRmOAelNng0jcsPcs6TUeoCJRh-rng-NtDY_eM/edit?gxids=7628) before Tuesday afternoon.
 - [Documentation Clinic](https://www.saltstack.com/lp/salt-community-documentation-clinic/): September 30 at 10:00am MT/4:00pm UTC. For more details and free registration, visit the Salt Community Site.
 - [Documentation Jam](https://www.saltstack.com/salt-community-documentation-jam/): October 7 at 9:00amMT/3:00pm UTC. Preparation guidelines, event details, and free registration are on the Salt Community Site.
-- SaltConf 20: October 29. Registration is open. Details are available at https://saltconf.com/ and will be updated as we finalize the agenda and schedule.
+- SaltConf 20: October 29. Registration is open. Details are available at https://saltproject.io/ and will be updated as we finalize the agenda and schedule.
 
 ## Working Groups (More info is available at https://github.com/saltstack/community)
 - Documentation: Thursday at 12:00pm MT/6:00pm UTC. Join us at https://zoom.us/j/255089953.
