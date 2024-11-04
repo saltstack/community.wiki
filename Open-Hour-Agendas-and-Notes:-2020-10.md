@@ -40,7 +40,7 @@ Magnesium release 3002 is live!
 SaltConf20 Virtually Everywhere will be the 7th annual SaltStack user conference. This event will be accessible globally on our virtual platform on October 29, 2020 from 9am to 6pm U.S. Mountain Time.
 - Fully virtual, attendance is free
 - [Register for SaltConf20 here!](https://hopin.to/events/saltconf20)
-- [Checkout the SaltConf20 Agenda here!](https://saltconf.com/saltconf20-virtual/saltconf20-agenda/)
+- [Checkout the SaltConf20 Agenda here!](https://saltproject.io)
 - We'll be having some special guests from VMware, and also an appearance from one of the co-creators of Kubernetes: Joe Beda!
 - Thomas Hatch will be giving several presentations during this multi-track conference
 - All presentations will be recorded, and will be available for view after the conference
@@ -178,7 +178,7 @@ Pedro will be responding to questions, comments, and concerns around this in the
 ## Meeting Notes
 ###  SaltConf 20 Virtual Event 
 - Thursday 2020-10-29 
-- To register and see details: [saltconf.com](https://https://saltconf.com/)
+- To register and see details: [saltconf](https://saltproject.io)
 - Focused on the Community specifically
 - Individual Networking, virtual booths
 - [Nominate Community Champion](https://forms.gle/D7XFSKbrRsf96sDR9)
@@ -271,7 +271,7 @@ Community Manager Cassandra Faris<br/>_Discussion begins at 8:50 on the video_
 Community Manager Cassandra Faris
 
 - Cassandra: docs jam next week. We'll have a keynote speaker - Erin McKean who works at Google in their documentation area. https://www.saltstack.com/resources/community/ <-- sign up there  
-- SaltConf virtual is oct: 29 - https://saltconf.com/
+- SaltConf virtual is oct: 29 - https://saltproject.io
 - Cassandra just opened a SEP - https://github.com/saltstack/salt-enhancement-proposals/pull/36 - for Community Advisory Board  
 #36 SEP 27: Create Community Advisory Board. This is the initial SEP about creating a Community Advisory Board.
 
